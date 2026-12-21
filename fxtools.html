@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0d12">
+<title>FXTools — All your tools, one workspace</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0d12;--panel:#12151d;--panel2:#171b25;--line:#272c38;--text:#f2f4f8;--muted:#9ba4b5;--accent:#8b5cf6;--accent2:#6d4aff;--mint:#6ee7c0;--shadow:0 18px 50px #0003}
+html[data-theme="light"]{color-scheme:light;--bg:#f5f6fa;--panel:#fff;--panel2:#f0f2f8;--line:#e1e5ee;--text:#161a25;--muted:#657086;--accent:#7046ed;--accent2:#5834d5;--mint:#087f67;--shadow:0 18px 50px #26304b12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;transition:background .2s,color .2s}button,input,select{font:inherit}button{cursor:pointer}.app{min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:248px;padding:24px 16px;background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:5}.brand{display:flex;align-items:center;gap:11px;padding:0 10px 28px;font-weight:800;font-size:20px;letter-spacing:-.7px}.logo{width:35px;height:35px;border-radius:11px;background:linear-gradient(140deg,#a78bfa,#6d4aff 65%,#4f46e5);display:grid;place-items:center;color:white;font-weight:900;box-shadow:0 7px 20px #7046ed55}.brand small{font-size:9px;display:block;color:var(--muted);font-weight:600;letter-spacing:1.7px;margin-top:-2px}.nav-label{font-size:10px;font-weight:800;color:var(--muted);letter-spacing:1.5px;padding:14px 12px 8px}.nav{display:grid;gap:4px}.nav button{border:0;background:transparent;color:var(--muted);padding:11px 12px;border-radius:10px;display:flex;align-items:center;gap:12px;text-align:left}.nav button:hover,.nav button.active{background:var(--panel2);color:var(--text)}.nav button.active{box-shadow:inset 3px 0 var(--accent)}.nav .ico{width:20px;text-align:center;font-size:16px}.sidebar-bottom{margin-top:auto}.plan{padding:15px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,var(--panel2),transparent)}.plan strong{display:block;font-size:12px;margin-bottom:5px}.plan p{margin:0 0 12px;color:var(--muted);font-size:11px}.progress{height:5px;border-radius:9px;background:var(--line);overflow:hidden}.progress span{display:block;width:36%;height:100%;background:var(--accent);border-radius:9px}.main{margin-left:248px;max-width:1700px;padding:26px 34px 60px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}.crumb{color:var(--muted);font-size:12px}.crumb b{color:var(--text);font-weight:650}.top-actions{display:flex;align-items:center;gap:10px}.search{position:relative}.search input{width:min(270px,26vw);padding:10px 13px 10px 36px;border:1px solid var(--line);border-radius:11px;background:var(--panel);color:var(--text);outline:none}.search span{position:absolute;left:12px;top:8px;color:var(--muted)}.icon-btn{width:39px;height:39px;border:1px solid var(--line);border-radius:11px;background:var(--panel);color:var(--text)}.avatar{width:37px;height:37px;border-radius:50%;display:grid;place-items:center;background:#2e244b;color:#d9ccff;font-weight:800}.hero{position:relative;overflow:hidden;border:1px solid #7554d955;border-radius:20px;background:radial-gradient(ellipse at 85% 15%,#7c3aed3b,transparent 42%),linear-gradient(115deg,#191528,#11151e 70%);padding:30px 32px;margin-bottom:26px;min-height:220px}.hero:after{content:"";position:absolute;width:220px;height:220px;border:1px solid #a78bfa28;border-radius:50%;right:9%;top:14px;box-shadow:0 0 0 25px #a78bfa08,0 0 0 55px #a78bfa06}.hero-content{position:relative;z-index:1;max-width:600px}.eyebrow{font-size:10px;letter-spacing:1.7px;color:#c4b5fd;font-weight:800;text-transform:uppercase}.hero h1{font-size:clamp(27px,3vw,39px);letter-spacing:-1.5px;line-height:1.1;margin:11px 0 12px}.hero p{color:#b4b5c6;margin:0 0 21px;max-width:520px}.btn{border:0;background:var(--accent);color:white;border-radius:10px;padding:10px 15px;font-weight:750;box-shadow:0 7px 18px #7046ed30}.btn:hover{background:var(--accent2)}.btn.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line);box-shadow:none}.btn.small{padding:8px 11px;font-size:12px}.hero .btn{background:#a78bfa;color:#19112f}.hero .btn:hover{background:#c4b5fd}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:31px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 17px}.stat-head{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.stat-icon{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:#8b5cf61a;color:#a78bfa}.stat strong{font-size:25px;display:block;letter-spacing:-.7px;margin:8px 0 2px}.stat small{font-size:11px;color:var(--muted)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:25px 0 14px}.section-head h2{margin:0;font-size:19px;letter-spacing:-.4px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:12px}.filter-row{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:15px}.chip{border:1px solid var(--line);border-radius:9px;padding:7px 11px;color:var(--muted);background:var(--panel);font-size:12px}.chip.active,.chip:hover{color:var(--text);border-color:#8b5cf6;background:#8b5cf61b}.tools-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.tool-card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:17px;min-height:158px;display:flex;flex-direction:column;transition:.18s;cursor:pointer}.tool-card:hover{transform:translateY(-3px);border-color:#8b5cf677;box-shadow:var(--shadow)}.tool-icon{width:39px;height:39px;border-radius:12px;display:grid;place-items:center;font-size:18px;margin-bottom:13px}.purple{background:#8b5cf61d;color:#a78bfa}.blue{background:#3b82f61c;color:#60a5fa}.green{background:#10b9811b;color:#34d399}.orange{background:#f973161b;color:#fb923c}.pink{background:#ec48991b;color:#f472b6}.tool-card h3{font-size:13px;margin:0 0 5px}.tool-card p{color:var(--muted);font-size:11px;line-height:1.45;margin:0 0 12px}.tool-foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;font-size:10px;color:var(--muted)}.tag{border-radius:6px;background:var(--panel2);padding:4px 6px}.bottom-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:15px;margin-top:28px}.panel{border:1px solid var(--line);border-radius:15px;background:var(--panel);padding:19px}.panel h3{font-size:14px;margin:0 0 15px}.activity{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.activity:last-child{border-bottom:0;padding-bottom:0}.activity .mini{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:var(--panel2)}.activity strong{font-size:12px;display:block}.activity small{font-size:10px;color:var(--muted)}.status{margin-left:auto;color:var(--mint);font-size:10px;background:#10b98117;border-radius:6px;padding:4px 7px}.api-callout{border:1px solid #8b5cf644;background:linear-gradient(135deg,#8b5cf615,transparent);border-radius:13px;padding:15px;margin-bottom:14px}.api-callout strong{font-size:12px}.api-callout p{font-size:11px;color:var(--muted);margin:6px 0 12px}.code{font:11px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);border:1px solid var(--line);padding:12px;border-radius:9px;overflow:auto;color:#b9a6ff}.view{display:none}.view.active{display:block}.empty{padding:30px;text-align:center;color:var(--muted)}.modal-backdrop{position:fixed;inset:0;background:#05060ab8;display:none;place-items:center;padding:20px;z-index:20}.modal-backdrop.open{display:grid}.modal{width:min(620px,100%);max-height:90vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.modal-head h2{font-size:18px;margin:0}.close{border:0;background:var(--panel2);color:var(--text);border-radius:9px;width:32px;height:32px}.drop{border:1.5px dashed #8b5cf677;border-radius:14px;padding:27px 15px;text-align:center;background:#8b5cf60a;cursor:pointer}.drop strong{display:block;margin:8px 0 4px}.drop p{color:var(--muted);font-size:12px;margin:0}.field{display:grid;gap:6px;margin:15px 0}.field label{font-size:12px;color:var(--muted)}.field input,.field select{width:100%;padding:10px 12px;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:9px;outline:none}.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.result{margin-top:14px;border:1px solid var(--line);background:var(--panel2);border-radius:10px;padding:12px;font-size:12px;display:none}.result.show{display:block}.notice{font-size:11px;color:var(--muted);margin-top:12px}.mobile-menu{display:none}
+@media(max-width:1200px){.tools-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.main{padding:24px}}
+@media(max-width:850px){.sidebar{width:72px;padding:20px 10px}.brand{padding:0 8px 25px}.brand .brand-text,.nav-label,.nav button .nav-text,.plan{display:none}.nav button{justify-content:center;padding:12px 5px}.nav .ico{font-size:18px}.main{margin-left:72px;padding:20px 16px}.tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bottom-grid{grid-template-columns:1fr}.search input{width:170px}.hero:after{right:-90px}}
+@media(max-width:520px){.topbar{align-items:flex-start}.search{display:none}.hero{padding:23px 20px}.hero h1{font-size:29px}.stats{gap:9px}.stat{padding:12px}.stat strong{font-size:21px}.tools-grid{gap:9px}.tool-card{padding:13px;min-height:165px}.section-head{align-items:start}.field-row{grid-template-columns:1fr}.top-actions{gap:6px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="logo">FX</div><div class="brand-text">FXTOOLS<small>TOOLS WORKSPACE</small></div></div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav class="nav" id="mainNav">
+    <button class="active" data-view="overview"><span class="ico">▦</span><span class="nav-text">Overview</span></button>
+    <button data-view="image"><span class="ico">▧</span><span class="nav-text">Image tools</span></button>
+    <button data-view="media"><span class="ico">▷</span><span class="nav-text">Audio & Video</span></button>
+    <button data-view="pdf"><span class="ico">▤</span><span class="nav-text">PDF tools</span></button>
+    <button data-view="downloader"><span class="ico">⇩</span><span class="nav-text">Media downloader</span></button>
+  </nav>
+  <div class="nav-label">DEVELOPER</div>
+  <nav class="nav">
+    <button data-view="api"><span class="ico">⌘</span><span class="nav-text">API & Keys</span></button>
+    <button data-view="account"><span class="ico">◉</span><span class="nav-text">Account settings</span></button>
+  </nav>
+  <div class="sidebar-bottom"><div class="plan"><strong>Free workspace</strong><p>36 MB of 100 MB demo quota used</p><div class="progress"><span></span></div></div></div>
+</aside>
+<main class="main">
+  <header class="topbar"><div class="crumb">Workspace&nbsp; / &nbsp;<b id="crumbText">Overview</b></div><div class="top-actions"><div class="search"><span>⌕</span><input id="searchInput" placeholder="Search tools..."></div><button class="icon-btn" id="themeToggle" title="Toggle theme">☼</button><button class="icon-btn" title="Notifications">♧</button><div class="avatar">K</div></div></header>
+
+  <section class="view active" id="view-overview">
+    <div class="hero"><div class="hero-content"><div class="eyebrow">✦ YOUR CREATIVE TOOLKIT</div><h1>Everything you need.<br>One simple workspace.</h1><p>Resize images, convert media, manage PDFs, and connect your own API — all from one place.</p><button class="btn" onclick="openTool('Image Resizer')">Explore tools&nbsp; ↗</button></div></div>
+    <div class="stats">
+      <div class="stat"><div class="stat-head">Available tools <span class="stat-icon">✣</span></div><strong>24</strong><small>Across 4 categories</small></div>
+      <div class="stat"><div class="stat-head">Files processed <span class="stat-icon">▤</span></div><strong id="processedCount">128</strong><small>Demo workspace activity</small></div>
+      <div class="stat"><div class="stat-head">API requests <span class="stat-icon">⌘</span></div><strong>2.4k</strong><small>Example usage data</small></div>
+      <div class="stat"><div class="stat-head">Workspace status <span class="stat-icon">◉</span></div><strong style="font-size:21px;color:var(--mint)">Ready</strong><small>Frontend demo mode</small></div>
+    </div>
+    <div class="section-head"><div><h2>Popular tools</h2><p>Get started with the tools people use most.</p></div><button class="btn secondary small" onclick="showView('image')">View all tools ↗</button></div>
+    <div class="tools-grid" id="popularGrid"></div>
+    <div class="bottom-grid"><div class="panel"><h3>Recent activity</h3><div class="activity"><div class="mini">▧</div><div><strong>Image resizer opened</strong><small>Just now · Browser processing</small></div><span class="status">Ready</span></div><div class="activity"><div class="mini">⌘</div><div><strong>API workspace viewed</strong><small>Today · Demo data</small></div><span class="status">Ready</span></div><div class="activity"><div class="mini">▤</div><div><strong>PDF tools explored</strong><small>Today · No files uploaded</small><span></span></div><span class="status">Ready</span></div></div><div class="panel"><h3>Your API workspace</h3><div class="api-callout"><strong>Build with the FXTools API</strong><p>Connect your app using private keys and usage quotas. Live API requires a deployed backend.</p><button class="btn small" onclick="showView('api')">Open API dashboard ↗</button></div><div class="code">GET /api/v1/tools<br>X-API-Key: YOUR_API_KEY</div><p class="notice">For the included backend, create a key at POST /admin/keys using X-Admin-Token. Then enter the API URL and key when opening a supported tool.</p></div></div>
+  </section>
+
+  <section class="view" id="view-image"><div class="section-head"><div><h2>Image tools</h2><p>Resize and convert images directly in your browser.</p></div></div><div class="tools-grid" id="imageGrid"></div></section>
+  <section class="view" id="view-media"><div class="section-head"><div><h2>Audio & Video</h2><p>Prepare, inspect, and convert media files. Full conversion needs the backend worker.</p></div></div><div class="tools-grid" id="mediaGrid"></div></section>
+  <section class="view" id="view-pdf"><div class="section-head"><div><h2>PDF tools</h2><p>Document utilities ready to connect to the FXTools API.</p></div></div><div class="tools-grid" id="pdfGrid"></div></section>
+  <section class="view" id="view-downloader"><div class="section-head"><div><h2>Media downloader</h2><p>Process direct media URLs you own or are authorized to download.</p></div></div><div class="panel" style="max-width:720px"><h3>Download a permitted direct media URL</h3><div class="field"><label>Direct file URL</label><input id="mediaUrl" type="url" placeholder="https://example.com/my-video.mp4"></div><button class="btn" onclick="checkMediaUrl()">Check URL ↗</button><div class="result" id="urlResult"></div><p class="notice">This single-file demo does not fetch or download remote URLs. In production, route requests through a secured backend, validate destinations to prevent SSRF, and follow the source platform’s terms. DRM and access restrictions must not be bypassed.</p></div></section>
+  <section class="view" id="view-api"><div class="section-head"><div><h2>API & Keys</h2><p>Developer access, authentication, and usage controls.</p></div><span class="tag">DEMO MODE</span></div><div class="bottom-grid"><div class="panel"><h3>API access</h3><div class="api-callout"><strong>Base URL</strong><p>Set this to your deployed backend domain.</p><div class="code">https://api.your-domain.com/api/v1</div></div><div class="field"><label>Demo API key</label><input id="apiKey" value="fx_demo_••••••••••••••••" readonly></div><button class="btn small" onclick="generateDemoKey()">Generate demo key</button><p class="notice">This is a visual demo key only. It does not authenticate requests. Real keys must be created and stored server-side, hashed at rest, scoped, rate-limited, and revocable.</p></div><div class="panel"><h3>Example request</h3><div class="code">curl -X GET \<br>&nbsp; https://api.your-domain.com/api/v1/tools \<br>&nbsp; -H "X-API-Key: YOUR_API_KEY"</div><h3 style="margin-top:20px">Suggested endpoints</h3><div class="activity"><div><strong>GET /tools</strong><small>List available tools</small></div><span class="status">GET</span></div><div class="activity"><div><strong>POST /image/resize</strong><small>Resize uploaded image</small></div><span class="status">POST</span></div><div class="activity"><div><strong>POST /pdf/merge</strong><small>Merge PDF documents</small></div><span class="status">POST</span></div><div class="activity"><div><strong>GET /usage</strong><small>Read usage and quota</small></div><span class="status">GET</span></div></div></div></section>
+  <section class="view" id="view-account"><div class="section-head"><div><h2>Account settings</h2><p>Preferences for this browser demo.</p></div></div><div class="panel" style="max-width:650px"><h3>Workspace profile</h3><div class="field"><label>Workspace name</label><input value="FXTools Workspace"></div><div class="field"><label>Email</label><input value="demo@fxtools.local" type="email"></div><div class="field"><label>Theme preference</label><select id="themeSelect"><option value="dark">Dark</option><option value="light">Light</option></select></div><button class="btn" onclick="applyTheme(document.getElementById('themeSelect').value)">Save preferences</button><p class="notice">Authentication and account persistence are not enabled in a standalone HTML file.</p></div></section>
+</main>
+</div>
+
+<div class="modal-backdrop" id="toolModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal"><div class="modal-head"><h2 id="modalTitle">Tool</h2><button class="close" onclick="closeModal()" aria-label="Close">×</button></div><div id="modalBody"></div></div></div>
+<input type="file" id="fileInput" hidden>
+<canvas id="workCanvas" hidden></canvas>
+<script>
+const toolData=[
+{name:"Gemini File Analyzer",desc:"Analyze images, audio, video, and PDF files with Gemini AI.",cat:"ai",icon:"✦",tone:"purple",tag:"Gemini API",action:"gemini"},
+{name:"Image Resizer",desc:"Resize images by pixel dimensions or percentage.",cat:"image",icon:"↔",tone:"purple",tag:"Browser",action:"resize"},
+{name:"Image Compressor",desc:"Reduce file size before sharing or uploading.",cat:"image",icon:"⌁",tone:"green",tag:"Browser",action:"compress"},
+{name:"Image Converter",desc:"Convert images to PNG, JPEG, or WebP.",cat:"image",icon:"▧",tone:"blue",tag:"Browser",action:"convert"},
+{name:"Image Cropper",desc:"Crop an image to a custom aspect ratio.",cat:"image",icon:"◩",tone:"pink",tag:"Planned",action:"crop"},
+{name:"Rotate Image",desc:"Rotate and flip image files.",cat:"image",icon:"⤾",tone:"orange",tag:"Planned",action:"rotate"},
+{name:"Image to PDF",desc:"Prepare images for a PDF document.",cat:"image",icon:"▤",tone:"purple",tag:"API required",action:"pdf"},
+{name:"Video Converter",desc:"Convert video formats with FFmpeg workers.",cat:"media",icon:"▷",tone:"purple",tag:"API required",action:"backend"},
+{name:"Audio Converter",desc:"Convert WAV, MP3, AAC, and FLAC.",cat:"media",icon:"♫",tone:"blue",tag:"API required",action:"backend"},
+{name:"Compress Video",desc:"Reduce video size and tune quality.",cat:"media",icon:"▣",tone:"green",tag:"API required",action:"backend"},
+{name:"Extract Audio",desc:"Extract an audio track from a video.",cat:"media",icon:"♫",tone:"orange",tag:"API required",action:"backend"},
+{name:"Trim Media",desc:"Trim clips using start and end timestamps.",cat:"media",icon:"✂",tone:"pink",tag:"API required",action:"backend"},
+{name:"Media Metadata",desc:"Inspect duration, codec, and resolution.",cat:"media",icon:"ⓘ",tone:"blue",tag:"API required",action:"backend"},
+{name:"Merge PDF",desc:"Combine multiple PDF files into one.",cat:"pdf",icon:"▤",tone:"purple",tag:"API required",action:"backend"},
+{name:"Split PDF",desc:"Extract selected pages from a PDF.",cat:"pdf",icon:"⫶",tone:"blue",tag:"API required",action:"backend"},
+{name:"Compress PDF",desc:"Optimize PDF size for sharing.",cat:"pdf",icon:"⌁",tone:"green",tag:"API required",action:"backend"},
+{name:"PDF to Image",desc:"Render PDF pages as images.",cat:"pdf",icon:"▧",tone:"orange",tag:"API required",action:"backend"},
+{name:"Protect PDF",desc:"Add document permissions and passwords.",cat:"pdf",icon:"♙",tone:"pink",tag:"API required",action:"backend"},
+{name:"Rotate PDF",desc:"Rotate selected pages in a document.",cat:"pdf",icon:"⤾",tone:"purple",tag:"API required",action:"backend"},
+{name:"Direct URL Downloader",desc:"Retrieve permitted direct media file URLs.",cat:"downloader",icon:"⇩",tone:"green",tag:"API required",action:"url"},
+{name:"Audio from Video",desc:"Save the audio from your own video file.",cat:"downloader",icon:"♫",tone:"blue",tag:"Browser",action:"backend"},
+{name:"URL Metadata",desc:"Inspect metadata for a permitted media URL.",cat:"downloader",icon:"ⓘ",tone:"orange",tag:"API required",action:"url"},
+{name:"API Key Manager",desc:"Manage keys, scopes, revocation, and quotas.",cat:"api",icon:"⌘",tone:"purple",tag:"Demo",action:"api"},
+{name:"Usage Analytics",desc:"Track API requests and quota consumption.",cat:"api",icon:"▥",tone:"blue",tag:"Demo",action:"api"},
+{name:"API Documentation",desc:"Explore endpoints and request examples.",cat:"api",icon:"⌘",tone:"green",tag:"Docs",action:"api"}
+];
+const labels={image:"Image tools",media:"Audio & Video",pdf:"PDF tools",downloader:"Media downloader",api:"Developer tools"};
+function card(t){return `<article class="tool-card" tabindex="0" role="button" onclick="openTool('${t.name}')" onkeydown="if(event.key==='Enter')openTool('${t.name}')"><div class="tool-icon ${t.tone}">${t.icon}</div><h3>${t.name}</h3><p>${t.desc}</p><div class="tool-foot"><span class="tag">${t.tag}</span><span>↗</span></div></article>`}
+function renderGrid(id,cat){document.getElementById(id).innerHTML=toolData.filter(t=>t.cat===cat).map(card).join("")}
+document.getElementById("popularGrid").innerHTML=[toolData[0],toolData[1],toolData[2],toolData[12],toolData[6],toolData[18],toolData[21],toolData[23]].map(card).join("");
+renderGrid("imageGrid","image");renderGrid("mediaGrid","media");renderGrid("pdfGrid","pdf");
+function showView(name){document.querySelectorAll(".view").forEach(v=>v.classList.remove("active"));const target=document.getElementById("view-"+name)||document.getElementById("view-overview");target.classList.add("active");document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===name));document.getElementById("crumbText").textContent=({overview:"Overview",image:"Image tools",media:"Audio & Video",pdf:"PDF tools",downloader:"Media downloader",api:"API & Keys",account:"Account settings"})[name]||"Overview";window.scrollTo({top:0,behavior:"smooth"})}
+document.querySelectorAll(".nav button[data-view]").forEach(b=>b.addEventListener("click",()=>showView(b.dataset.view)));
+document.getElementById("searchInput").addEventListener("input",e=>{const q=e.target.value.toLowerCase();if(!q)return;showView("image");const matches=toolData.filter(t=>(t.name+" "+t.desc+" "+t.cat).toLowerCase().includes(q));document.getElementById("imageGrid").innerHTML=matches.map(card).join("")||'<div class="empty">No matching tools found.</div>';});
+function applyTheme(t){document.documentElement.dataset.theme=t;document.getElementById("themeSelect").value=t;document.getElementById("themeToggle").textContent=t==="dark"?"☼":"☾";localStorage.setItem("fxtools-theme",t)}
+document.getElementById("themeToggle").addEventListener("click",()=>applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"));
+try{applyTheme(localStorage.getItem("fxtools-theme")||"dark")}catch(e){}
+const modal=document.getElementById("toolModal"),body=document.getElementById("modalBody");
+function openTool(name){const t=toolData.find(x=>x.name===name);if(!t)return;document.getElementById("modalTitle").textContent=t.name;
+if(t.action==="resize"||t.action==="compress"||t.action==="convert"){body.innerHTML=`<div class="drop" id="imageDrop" onclick="document.getElementById('fileInput').click()"><div style="font-size:26px;color:var(--accent)">↑</div><strong>Choose an image file</strong><p>JPG, PNG, WebP · processed locally in this browser</p></div><div id="imageControls" style="display:none"><div class="field-row"><div class="field"><label>Width (px)</label><input id="imgWidth" type="number" min="1" max="8000" value="800"></div><div class="field"><label>Height (px)</label><input id="imgHeight" type="number" min="1" max="8000" value="600"></div></div><div class="field-row"><div class="field"><label>Output format</label><select id="imgFormat"><option value="image/webp">WebP</option><option value="image/jpeg">JPEG</option><option value="image/png">PNG</option></select></div><div class="field"><label>Quality (JPEG/WebP)</label><input id="imgQuality" type="range" min=".3" max="1" step=".05" value=".85"></div></div><div id="imagePreview" style="margin:12px 0;text-align:center"></div><button class="btn" onclick="processImage('${t.action}')">Process & download</button></div><div class="result" id="toolResult"></div><p class="notice">Your selected image stays in this browser. Processing happens locally; files are not uploaded.</p>`;document.getElementById("fileInput").accept="image/*";document.getElementById("fileInput").onchange=loadImage;}
+else if(t.action==="url"){body.innerHTML=`<p style="color:var(--muted)">Enter a direct media URL that you own or are authorized to retrieve. This demo validates the URL format only; actual retrieval belongs on a secured backend.</p><div class="field"><label>Direct media URL</label><input id="modalUrl" type="url" placeholder="https://example.com/media.mp4"></div><button class="btn" onclick="validateModalUrl()">Validate URL</button><div class="result" id="toolResult"></div><p class="notice">Do not use this for bypassing DRM, authentication, or a platform's download restrictions.</p>`}
+else if(t.action==="api"){showView("api");return}
+else if(t.action==="gemini"){
+body.innerHTML=`<div class="tool-icon purple" style="margin:0 0 12px">✦</div><p>Use Gemini to summarize or inspect an image, audio, video, PDF, or text file.</p><div class="field"><label>Backend API URL</label><input id="apiBase" type="url" value="http://localhost:8000" placeholder="https://api.your-domain.com"></div><div class="field"><label>FXTools API key (not the Gemini key)</label><input id="sessionApiKey" type="password" autocomplete="off" placeholder="fx_live_..."></div><div class="field"><label>File to analyze</label><input id="apiUpload" type="file" accept="image/*,audio/*,video/*,application/pdf,text/plain" style="width:100%;padding:10px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--text)"></div><div class="field"><label>Instruction for Gemini</label><input id="geminiPrompt" value="Summarize this file and identify its key details."></div><button class="btn" onclick="callGeminiTool()">Upload & analyze</button><div class="result" id="toolResult"></div><p class="notice">The Gemini secret stays on the backend. Configure GEMINI_API_KEY in backend/.env and use your FXTools API key here.</p>`;
+}
+else if(t.action==="backend"){
+const endpoint = t.name==="Merge PDF" ? "/api/v1/pdf/merge" :
+(t.name==="Media Metadata" ? "/api/v1/media/metadata" :
+(t.cat==="media" ? "/api/v1/media/convert" : ""));
+body.innerHTML=`<div class="tool-icon ${t.tone}" style="margin:0 0 12px">${t.icon}</div><p>${t.desc}</p>
+<div class="api-callout"><strong>Connect to your FXTools backend</strong><p>Enter your deployed API URL and API key for this session. They are not written into this HTML file or saved by this page.</p></div>
+<div class="field"><label>Backend API URL</label><input id="apiBase" type="url" placeholder="https://api.your-domain.com" value="http://localhost:8000"></div>
+<div class="field"><label>FXTools API key</label><input id="sessionApiKey" type="password" autocomplete="off" placeholder="fx_live_..."></div>
+<div class="field"><label>Choose file${t.name==="Merge PDF"?"s (select at least 2 PDFs)":""}</label><input id="apiUpload" type="file" ${t.name==="Merge PDF"?"multiple accept='.pdf,application/pdf'":""} style="width:100%;padding:10px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--text)"></div>
+${t.cat==="media" && t.name!=="Media Metadata"?`<div class="field"><label>Output format</label><select id="mediaOutput"><option>mp4</option><option>webm</option><option>mp3</option><option>wav</option><option>m4a</option><option>ogg</option></select></div>`:""}
+<button class="btn" onclick="callBackendTool('${t.name}','${endpoint}')">Upload & process</button>
+<div class="result" id="toolResult"></div><p class="notice">This form sends the selected file to the backend you specify. Use HTTPS in production. Your API key is sent in the request header and is not stored by this page.</p>`}
+modal.classList.add("open")}
+function closeModal(){modal.classList.remove("open")}
+modal.addEventListener("click",e=>{if(e.target===modal)closeModal()});document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
+let selectedImage=null,selectedImageUrl=null;
+function loadImage(e){const file=e.target.files&&e.target.files[0];if(!file)return;if(!file.type.startsWith("image/")){alert("Please choose a valid image file.");return}selectedImage=new Image();selectedImage.onload=()=>{document.getElementById("imageControls").style.display="block";document.getElementById("imgWidth").value=selectedImage.naturalWidth;document.getElementById("imgHeight").value=selectedImage.naturalHeight;document.getElementById("imagePreview").innerHTML=`<img src="${selectedImage.src}" style="max-width:100%;max-height:190px;border-radius:9px" alt="Selected image preview"><p class="notice">${file.name} · ${selectedImage.naturalWidth} × ${selectedImage.naturalHeight}px</p>`;};selectedImage.src=URL.createObjectURL(file);document.getElementById("toolResult").classList.remove("show")}
+function processImage(action){if(!selectedImage)return;let w=Math.max(1,Math.min(8000,Number(document.getElementById("imgWidth").value)||800)),h=Math.max(1,Math.min(8000,Number(document.getElementById("imgHeight").value)||600));if(action==="compress"){w=Math.min(w,selectedImage.naturalWidth);h=Math.min(h,selectedImage.naturalHeight)}const c=document.getElementById("workCanvas");c.width=w;c.height=h;c.getContext("2d").drawImage(selectedImage,0,0,w,h);const type=document.getElementById("imgFormat").value,q=Number(document.getElementById("imgQuality").value);c.toBlob(blob=>{if(!blob){alert("Could not process this image.");return}const a=document.createElement("a"),url=URL.createObjectURL(blob);a.href=url;a.download="fxtools-output."+({"image/webp":"webp","image/jpeg":"jpg","image/png":"png"}[type]);a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);const r=document.getElementById("toolResult");r.classList.add("show");r.innerHTML=`<strong style="color:var(--mint)">✓ Image processed</strong><br>Output: ${w} × ${h}px · ${(blob.size/1024).toFixed(1)} KB`;document.getElementById("processedCount").textContent=Number(document.getElementById("processedCount").textContent)+1;},type,q)}
+function validateModalUrl(){const input=document.getElementById("modalUrl"),r=document.getElementById("toolResult");r.classList.add("show");try{const u=new URL(input.value);if(!["http:","https:"].includes(u.protocol))throw Error();r.textContent="URL format looks valid. No request was made; connect a secured backend to retrieve the file."}catch(e){r.textContent="Enter a valid http or https URL."}}
+function checkMediaUrl(){const v=document.getElementById("mediaUrl").value,r=document.getElementById("urlResult");r.classList.add("show");try{const u=new URL(v);if(!["http:","https:"].includes(u.protocol))throw Error();r.textContent="URL format looks valid. This frontend has not fetched the URL. A production backend must block private IP ranges and validate redirects to prevent SSRF."}catch(e){r.textContent="Enter a valid http or https URL."}}
+
+
+async function callGeminiTool(){
+  const result=document.getElementById("toolResult");
+  const base=(document.getElementById("apiBase")?.value||"").trim().replace(/\/+$/,"");
+  const apiKey=(document.getElementById("sessionApiKey")?.value||"").trim();
+  const file=document.getElementById("apiUpload")?.files?.[0];
+  const prompt=document.getElementById("geminiPrompt")?.value||"Summarize this file.";
+  if(!base||!apiKey||!file){result.classList.add("show");result.textContent="Enter backend URL, FXTools API key, and choose a file.";return}
+  const form=new FormData();form.append("file",file);form.append("prompt",prompt);
+  result.classList.add("show");result.textContent="Uploading file to FXTools, then asking Gemini to analyze it…";
+  try{
+    const response=await fetch(base+"/api/v1/ai/analyze-file",{method:"POST",headers:{"X-API-Key":apiKey},body:form});
+    const data=await response.json();
+    if(!response.ok)throw new Error(data.detail||"Request failed ("+response.status+")");
+    result.textContent=data.analysis||"Gemini returned no analysis.";
+    document.getElementById("processedCount").textContent=Number(document.getElementById("processedCount").textContent)+1;
+  }catch(err){result.textContent="Analysis failed: "+err.message+" Check backend, FXTools API key, Gemini configuration, CORS, and quotas."}
+}
+async function callBackendTool(name, endpoint){
+  const result=document.getElementById("toolResult");
+  const base=(document.getElementById("apiBase")?.value||"").trim().replace(/\/+$/,"");
+  const apiKey=(document.getElementById("sessionApiKey")?.value||"").trim();
+  const picker=document.getElementById("apiUpload");
+  if(!base){result.classList.add("show");result.textContent="Enter your backend URL.";return}
+  if(!apiKey){result.classList.add("show");result.textContent="Enter your FXTools API key. The frontend cannot create a working key by itself.";return}
+  if(!picker || !picker.files || !picker.files.length){result.classList.add("show");result.textContent="Choose a file first.";return}
+  if(!endpoint){result.classList.add("show");result.textContent="This tool's endpoint is not implemented in the current backend yet.";return}
+  const form=new FormData();
+  if(name==="Merge PDF"){
+    if(picker.files.length<2){result.classList.add("show");result.textContent="Select at least two PDF files.";return}
+    for(const f of picker.files) form.append("files",f);
+  } else {
+    form.append("file",picker.files[0]);
+    if(endpoint==="/api/v1/media/convert"){
+      form.append("output",document.getElementById("mediaOutput")?.value||"mp4");
+    }
+  }
+  result.classList.add("show");result.textContent="Uploading and processing…";
+  try{
+    const response=await fetch(base+endpoint,{method:"POST",headers:{"X-API-Key":apiKey},body:form});
+    if(!response.ok){
+      let msg="Request failed ("+response.status+").";
+      try{const data=await response.json();msg=data.detail||msg}catch(e){}
+      throw new Error(msg);
+    }
+    const blob=await response.blob();
+    const disposition=response.headers.get("Content-Disposition")||"";
+    const match=disposition.match(/filename="?([^";]+)"?/i);
+    const filename=match?match[1]:(name==="Merge PDF"?"fxtools-merged.pdf":"fxtools-output");
+    const url=URL.createObjectURL(blob),a=document.createElement("a");
+    a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1500);
+    result.innerHTML='<strong style="color:var(--mint)">✓ Complete — download started.</strong>';
+    document.getElementById("processedCount").textContent=Number(document.getElementById("processedCount").textContent)+1;
+  }catch(err){
+    result.textContent="Could not process file: "+err.message+" Check backend URL, API key, CORS, and that the backend is running.";
+  }
+}
+function generateDemoKey(){document.getElementById("apiKey").value="fx_demo_"+Array.from(crypto.getRandomValues(new Uint8Array(12))).map(b=>b.toString(16).padStart(2,"0")).join("");}
+</script>
+</body>
+</html>
