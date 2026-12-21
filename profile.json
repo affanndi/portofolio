@@ -4,25 +4,27 @@
   "bio": "Aku membangun dunia di Roblox, dari Titik Nol Cilacap sampai Pantai Teluk Penyu. Di luar Roblox, aku membuat aplikasi, mendesain, dan mendokumentasikan acara lewat foto dan video.",
   "links": [
     [
-      "3D, Roblox & Desain",
-      "Model Blender, peta Roblox, dan desain grafis",
+      "3D Blender",
+      "Model dan render",
       "https://s.id/portofolioaffandi",
       "card",
-      "Karya"
+      "3D Blender",
+      "blender"
     ],
     [
-      "Foto & Video",
+      "Fotografi",
       "Fotografi, dokumentasi, dan penyuntingan",
       "https://s.id/videofann",
       "card",
-      "Karya"
+      "Foto",
+      "photo"
     ],
     [
       "Cilacap Roblox",
       "Map buatanku",
       "https://www.roblox.com/share/g/439066923",
       "card",
-      "Karya"
+      "Roblox"
     ],
     [
       "Podcast Politeknik Negeri Cilacap",
@@ -39,23 +41,23 @@
       "Sosial"
     ],
     [
-      "Cilacap Roblox",
-      "TikTok · @affanstudio_",
+      "TikTok · Cilacap Roblox",
+      "@affanstudio_",
       "https://www.tiktok.com/@affanstudio_?is_from_webapp=1&sender_device=pc",
       "card",
       "Sosial"
     ],
     [
       "YouTube",
-      "Affandiahnaf",
+      "@Affandiahnaf",
       "https://youtube.com/c/Affandiahnaf",
       "card",
       "Sosial"
     ],
     [
       "Instagram",
-      "Beranda Instagram",
-      "https://instagram.com/",
+      "@appanndii",
+      "https://www.instagram.com/appanndii/",
       "card",
       "Sosial"
     ],
@@ -85,14 +87,15 @@
       "Roblox · 3D modeling",
       "https://www.roblox.com/share?code=bf0d4f95a1eb704c91a1af3e864faeeb&type=ExperienceDetails&stamp=1771178089380",
       "card",
-      "Karya"
+      "Roblox"
     ],
     [
-      "Titik Nol Cilacap",
+      "Di balik map Cilacap",
       "Pantai Kemiren & Teluk Penyu · Roblox",
       "https://linktr.ee/cilacaproblox",
       "web",
-      "Karya"
+      "Roblox",
+      "cilacap"
     ],
     [
       "Video pilihan",
@@ -184,6 +187,14 @@
       "https://drive.google.com/drive/folders/1yjNcyoBhbBdoPj_cL_ZvaSkQDP1PYFpo",
       "web",
       "Dokumentasi"
+    ],
+    [
+      "Desain",
+      "Desain grafis",
+      "https://s.id/portofolioaffandi",
+      "card",
+      "Desain",
+      "design"
     ]
   ]
 }
