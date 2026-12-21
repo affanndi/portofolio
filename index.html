@@ -8,17 +8,15 @@
 *{box-sizing:border-box}body{margin:auto;width:min(1100px,90%);background:#f8f7f2;color:#191916;font:16px Arial,sans-serif;--orange:#ff5828}button,input,select,textarea,a{font:inherit;color:inherit}button,a{cursor:pointer;text-decoration:none}button{border:none;background:none;padding:0}header,footer,.row,.line,nav{display:flex;align-items:center;gap:14px}header,footer,.line{justify-content:space-between}header{height:86px;border-bottom:1px solid #cecec6}b{letter-spacing:-.05em;font-size:22px}b span,h1 span{color:var(--orange)}nav{gap:24px;font-size:14px}.pill,dialog button,dialog a{display:inline-block;border:1px solid #c2c2bb;padding:10px 16px;border-radius:30px;font-size:14px}button:hover,a:hover{color:#bd390f}.hero{display:grid;grid-template-columns:60% 40%;align-items:center;padding:54px 0}small,footer{font:12px monospace;letter-spacing:.08em;text-transform:uppercase}h1{font-size:clamp(66px,11vw,152px);line-height:.96;letter-spacing:-.085em;margin:18px 0 22px -.055em;overflow-wrap:anywhere}p{color:#575751;line-height:1.55;margin:6px 0;max-width:490px;font-size:18px;white-space:pre-line;overflow-wrap:anywhere}svg{width:100%;max-height:335px}h2{font-size:27px;letter-spacing:-.05em}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.row{text-align:left;padding:22px;background:white;border:1px solid #deded6;border-radius:20px;transition:.2s;min-width:0}.row:hover{transform:translateY(-3px);border-color:var(--orange)}i{display:grid;place-items:center;border-radius:15px;background:#222;color:white;width:54px;height:54px;flex:none;font:bold 24px Arial;letter-spacing:-.06em}.row strong{font-size:19px;letter-spacing:-.035em}.row div{overflow-wrap:anywhere}.row span{display:block;color:#64645e;font-size:14px;margin-top:6px}.row em{margin-left:auto;font:24px Arial}footer{margin:42px 0 24px;border-top:1px solid #cecec6;padding-top:20px}
 dialog{width:min(660px,95%);border:none;background:#faf9f5;color:inherit;padding:22px;border-radius:22px;max-height:94dvh}dialog::backdrop{background:#18171099;backdrop-filter:blur(6px)}body:has(dialog[open]){overflow:hidden}dialog h2{margin:6px 0;overflow-wrap:anywhere}dialog p,label{font-size:14px}dialog a,.primary{background:#191916;color:white;border:none;margin:10px 0}dialog a:hover,.primary:hover{background:#ab320c;color:white}dialog.wide{width:96%;max-width:1440px}iframe{width:100%;height:65dvh;border:1px solid #ccc;border-radius:12px;background:white}input,textarea,select{display:block;width:100%;padding:10px;background:white;border:1px solid #ccc;border-radius:9px;margin:4px 0 12px}fieldset{border:1px solid #ddd;border-radius:14px;margin:14px 0;min-width:0}fieldset button{margin:3px;padding:7px 12px}output{display:block;color:#ac340f;font-size:14px}#detail{white-space:pre-line;overflow-wrap:anywhere;line-height:1.6}#detail img{border-radius:50%;width:80px;display:block;margin:20px 0}
 @media(max-width:720px){.grid{grid-template-columns:1fr}.hero{grid-template-columns:1fr;padding:44px 0 18px;position:relative}.hero svg{position:absolute;width:25%;right:0;top:48px}h1{max-width:75%;font-size:17vw}.hero small{display:block;max-width:70%}p{font-size:16px}.row{padding:16px}nav>a{display:none}header{height:70px}dialog{padding:15px}footer{font-size:10px}}
+body{background:#f3f6fb;color:#141b2d;--orange:#315aff;font-family:Inter,"Segoe UI",sans-serif}header,footer{border-color:#dce2ee}header b{font-size:32px;letter-spacing:-.09em}main{display:grid;grid-template-columns:32% 1fr;gap:6%;align-items:start;padding-top:48px}#links{min-width:0}.hero{display:block;padding:0;position:sticky;top:32px}.portrait{display:block;width:122px;height:122px;border-radius:40px;object-fit:cover;margin-bottom:28px;box-shadow:0 8px 25px #28406b20}#role{color:#284eca;font:bold 12px "Segoe UI",sans-serif;letter-spacing:.06em}h1{font-size:clamp(52px,5.5vw,78px);letter-spacing:-.07em;line-height:1.02}p{font-size:16px;color:#545f75}h2{margin:0 0 18px}#count{margin-bottom:15px;color:#65738a}#tabs{display:flex;overflow:auto;gap:6px;padding-bottom:18px;scrollbar-width:thin}#tabs button{white-space:nowrap;padding:10px 14px;font-size:14px;border-radius:30px;background:white}#tabs [aria-pressed=true],.pill,.primary,dialog a{background:#244be7;color:white;border:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.row{padding:17px;border-color:#e2e7f1;box-shadow:0 5px 18px #1b345408;gap:10px}.row strong{font-size:17px}.row span{font-size:13px;line-height:1.4}.row em{color:#315aff}i{width:40px;height:40px;font-size:17px;background:#eaf0ff;color:#264ac9;border-radius:13px}i[hidden]{display:none}i[style]{color:white}.row[data-feature]{display:grid;grid-template-columns:1fr auto;overflow:hidden;padding:0 0 18px;align-content:start}.row img{width:100%;aspect-ratio:1.65;object-fit:cover;grid-column:1/-1;margin-bottom:6px}.row[data-feature] div{padding-left:16px}.row[data-feature] em{margin-right:16px}.photos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}.photos button{border:0;padding:0}.photos .full{grid-column:1/-1}#detail .photos img{margin:0;width:100%;border-radius:12px;aspect-ratio:1.4;object-fit:cover}.photos .full img{aspect-ratio:auto!important}dialog{background:#f6f8ff}.row:hover,a:hover,button:hover{color:#264ac9}.pill:hover{color:white;background:#17274b}
+@media(max-width:950px){main{display:block;padding-top:25px}.hero{position:static;padding-bottom:32px}.portrait{width:82px;height:82px;border-radius:26px;margin-bottom:18px}h1{max-width:100%;font-size:clamp(37px,9vw,64px);margin:10px 0}.hero p{max-width:640px}.hero small{max-width:none}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.row img{aspect-ratio:2.15}.row{padding:14px}h2{font-size:23px}}
 </style>
 <header><b>affan<span>✳</span></b><nav><a href="#links">Karya & tautan</a><button class="pill" id="admin">⚙ Dashboard</button></nav></header>
 <main>
-<section class="hero"><div><small id="role"></small><h1></h1><p id="bio"></p></div>
-<svg viewBox="0 0 420 340" aria-hidden="true">
-<circle cx="210" cy="170" r="145" fill="#ff5828"/>
-<g id="orb" transform="rotate(-33 210 170)" fill="none" stroke="#201b16" stroke-width="1.4"></g>
-<path d="M11 210Q80 195 151 226T337 229Q443 198 352 151" fill="none" stroke="#191916" stroke-width="3"/>
-<path d="M80 20Q83 79 143 82Q83 85 80 144Q77 85 17 82Q77 79 80 20M340 220Q342 261 383 263Q342 265 340 306Q338 265 297 263Q338 261 340 220"/>
-</svg></section>
-<section id="links"><div class="line"><h2>Karya & tautan</h2><small id="count"></small></div><div class="grid"></div></section>
+<section class="hero"><div><img class="portrait" alt="" src="https://cdn.s.id/images/b3bdfedb-7286-4f46-8708-7b1a5e10772a_500x500.png"><small id="role"></small><h1></h1><p id="bio"></p></div>
+</section>
+<section id="links"><div class="line"><h2>Karya & tautan</h2><small id="count"></small></div><div id="tabs"></div><div class="grid"></div></section>
 </main><footer><span id="credit"></span><a href="#">Ke atas ↑</a></footer>
 <dialog id="viewer"><div class="line"><h2></h2><button>Tutup ×</button></div><div id="detail"></div><a target="_blank" rel="noopener noreferrer">Buka di tab baru ↗</a></dialog>
 <dialog id="editor"><div class="line"><h2>Dashboard</h2><button id="close">Tutup ×</button></div>
@@ -30,12 +28,8 @@ dialog{width:min(660px,95%);border:none;background:#faf9f5;color:inherit;padding
 <label>Token GitHub<input type="password" autocomplete="off" id="key"></label><button id="publish" type="button" class="primary">Terbitkan</button></details><output></output></form></dialog>
 <script>
 const $=s=>document.querySelector(s), make=(tag,t='')=>{const e=document.createElement(tag);e.textContent=t;return e};
-for(let j=-8;j<=8;j++){
- const e=document.createElementNS('http://www.w3.org/2000/svg','ellipse');
- for(const [k,v] of Object.entries({cx:210,cy:170+j*13,rx:185*Math.sqrt(1-(j/9)**2),ry:46*Math.sqrt(1-(j/9)**2)}))e.setAttribute(k,v);
- $('#orb').append(e)
-}
-let data={"name":"Affan","role":"Developer & Designer","bio":"Aku membuat aplikasi musik, merancang antarmuka, dan membangun alat digital untuk kebutuhan sehari-hari.","links":[["Fayles Music","Pemutar musik untuk Android dan Windows","https://affanndi.github.io/fayles/","web"],["FXTools","Kumpulan alat digital dalam satu ruang","fxtools.html","web"],["GitHub","@affanndi · Kode dan proyek publik","https://github.com/affanndi","card"],["LinkedIn","Profil profesional dan pengalaman kerja","","card"]]},draft,version;
+const images=["https://cdn.s.id/images/1f22d5aa-a576-46da-92e0-67c0f3679178_1759x1055.webp.jpeg","https://cdn.s.id/images/332a900b-918a-41d7-af90-ce1a5e88633a_1950x1170.webp.jpeg","https://cdn.s.id/images/48eb5371-6906-406a-9abb-b191f0a28a49_1759x1055.webp.jpeg","https://cdn.s.id/images/b5468f3e-7719-445f-987e-bf4b4a8ce4a6_1957x903.png","https://cdn.s.id/images/0fc80ca1-267f-4d47-93f1-eae059521cc3_2532x1170.webp.png","https://cdn.s.id/images/cb87ed5e-5624-4f2a-bc53-9fb18b2a4e76_1859x857.png","https://cdn.s.id/images/6a96e712-9603-4db8-9d0f-d09e2e5d9f92_1957x903.png","https://cdn.s.id/images/71d5e654-b461-47a9-9595-8044e1847985_1600x739.webp.jpeg","https://cdn.s.id/images/55a7d255-c7c0-4b36-a129-88ae881bb281_980x551.webp.jpeg","https://cdn.s.id/images/14072e98-6eb9-4f4c-a981-364420b0fb8d_980x551.webp.jpeg","https://cdn.s.id/images/4ae69c61-95d3-45fa-89ab-3ff71c1d73bb_980x551.webp.jpeg","https://cdn.s.id/images/40107c40-d3d8-4bde-9694-1ac7061b11d4_980x551.webp.jpeg","https://cdn.s.id/images/ee0f8f7e-7d3d-47c4-938b-f1c8801b76a5_1920x1080.webp.jpeg","https://cdn.s.id/images/b0b2cbc4-d4f9-4f17-9d79-3ad7276ff462_2703x3380.webp.jpeg","https://cdn.s.id/images/703efd1a-fb13-4817-a6ba-631442a2ae42_692x980.webp.jpeg","https://cdn.s.id/images/64d7dd9d-ae81-4bbd-a8b8-265cefff1bb8_2747x3435.webp.jpeg","https://cdn.s.id/images/6b7fb2f9-779b-49b2-885f-04360704cc81_2609x3263.webp.jpeg","https://cdn.s.id/images/898d877d-8fe0-4be2-9404-0940ec793b92_784x980.webp.jpeg","https://cdn.s.id/images/e1890733-fddc-486e-a076-50ec45c32095_980x170.png","https://cdn.s.id/images/b3d292f3-502b-4525-b710-d5af184f7a5c_691x980.png","https://cdn.s.id/images/dd1ca1fc-088a-496e-9259-48541424ea28_690x980.png","https://cdn.s.id/images/5740f837-fd1a-4a0b-948b-bef51bcf90d8_702x980.png","https://cdn.s.id/images/9b212c63-9810-4d38-ab95-5f1da5e4a3e2_980x980.webp.jpeg","https://cdn.s.id/images/548f6461-6519-4859-a7c4-7e0cbaf26b30_980x980.webp.jpeg","https://cdn.s.id/images/008dd7ae-8955-4896-9965-87493f67034a_783x980.webp.jpeg","https://cdn.s.id/images/be8aeb6a-5a5f-4fbd-abe9-ac7b709da587_783x980.webp.jpeg","https://cdn.s.id/images/c3178801-0d2a-41d6-9529-880eb11383de_783x980.webp.jpeg","https://cdn.s.id/images/fc6233b4-6113-4488-8b8e-329e09f53ba5_980x979.webp.jpeg","https://cdn.s.id/images/ac203588-62e8-4a68-9590-a36a7e2e842f_980x980.webp.jpeg","https://cdn.s.id/images/10375c1f-90cd-44ce-9d01-de46ef36fbaa_980x980.webp.jpeg","https://cdn.s.id/images/00b99462-2048-476e-877a-bf9c901f11db_979x980.webp.jpeg","https://cdn.s.id/images/01967a83-28cd-4499-a62a-49b13200a6d9_980x980.webp.jpeg","https://cdn.s.id/images/5d649a94-6135-43cf-900d-c420b2f04842_980x551.webp.jpeg","https://cdn.s.id/images/84e90dca-a71b-4b1b-aa95-699ac3c872c0_2325x3100.webp.jpeg","https://cdn.s.id/images/0880f2d7-e775-419a-a5fd-fed59ab9c9f9_734x980.webp.jpeg","https://cdn.s.id/images/ebfd12b1-ed88-49cf-94bd-f25d7faf9a4e_734x980.webp.jpeg","https://cdn.s.id/images/ca88ad82-35e8-4bd3-afa4-ccc61150f44e_734x980.webp.jpeg"];
+let filter='Semua',data={"name":"Affandi Ahnaf B","role":"Roblox Developer & 3D Artist","bio":"Aku membangun dunia di Roblox, dari Titik Nol Cilacap sampai Pantai Teluk Penyu. Di luar Roblox, aku membuat aplikasi, mendesain, dan mendokumentasikan acara lewat foto dan video.","links":[["3D, Roblox & Desain","Model Blender, peta Roblox, dan desain grafis","https://s.id/portofolioaffandi","card","Karya"],["Foto & Video","Fotografi, dokumentasi, dan penyuntingan","https://s.id/videofann","card","Karya"],["Podcast Politeknik Negeri Cilacap","YouTube","https://youtu.be/K-fWDabK6Tw?si=kt7-dj5eb5crnlta","web","Video"],["LinkedIn","Affandi Ahnaf B","https://www.linkedin.com/in/affandi-ahnaf-bahtiar-28b7b437a","card","Sosial"],["Cilacap Roblox","TikTok · @affanstudio_","https://www.tiktok.com/@affanstudio_?is_from_webapp=1&sender_device=pc","card","Sosial"],["YouTube","Affandiahnaf","https://youtube.com/c/Affandiahnaf","card","Sosial"],["Instagram","Beranda Instagram","https://instagram.com/","card","Sosial"],["GitHub","@affanndi · Kode dan proyek publik","https://github.com/affanndi","card","Sosial"],["Fayles Music","Pemutar musik untuk Android dan Windows","https://affanndi.github.io/fayles/","web","Aplikasi"],["FXTools","Kumpulan alat digital dalam satu ruang","fxtools.html","web","Aplikasi"],["GetFish","Roblox · 3D modeling","https://www.roblox.com/share?code=bf0d4f95a1eb704c91a1af3e864faeeb&type=ExperienceDetails&stamp=1771178089380","card","Karya"],["Titik Nol Cilacap","Pantai Kemiren & Teluk Penyu · Roblox","https://linktr.ee/cilacaproblox","web","Karya"],["Video pilihan","YouTube","https://youtu.be/wpKFBWZ3Xrc","web","Video"],["Portofolio Video Caffee","YouTube","https://youtu.be/pDiNqVtBpz0","web","Video"],["Company Profile BPM PNC","YouTube","https://youtu.be/r2qa_A52bJ0","web","Video"],["Feeds & Reels TRMC","Instagram · @trmcpnc","https://www.instagram.com/trmcpnc?igsh=MzZvd3kyNWxuMnp5","card","Video"],["Editing konten multimedia","Google Drive","https://drive.google.com/drive/folders/1ac32VLcf0DViOAk0POJr8RmGUA1DGwhP","web","Dokumentasi"],["Panitia Emicon","Google Drive","https://drive.google.com/drive/folders/1PdRBg99CLx_TeOAorlOGNIdXP86YRs5w","web","Dokumentasi"],["Peserta Emicon","Google Drive","https://drive.google.com/drive/folders/1FRhk9wUjHnDATePMUBQgNSjyvLn6i5Qs","web","Dokumentasi"],["Foto bersama final Emicon","Google Drive","https://drive.google.com/drive/folders/1upolpe-pkDk3Budn9THslrVHaRa2TlFD","web","Dokumentasi"],["Video Jaksa","Google Drive","https://drive.google.com/drive/folders/1gHxf-DHLHTNNAtSLKaB110UmAquaLfc0","web","Dokumentasi"],["Jaksa Masuk Kampus","Google Drive","https://drive.google.com/drive/folders/1DxAadtiiWpaTCjhUbq8NJZivNF8NV3El","web","Dokumentasi"],["TOEFL PNC 2024","Google Drive","https://drive.google.com/drive/folders/1vsn79x_Us88eWPtsK2hAuYHnezH1eYFp","web","Dokumentasi"],["Rapat Tahunan IOM 2024","Google Drive","https://drive.google.com/drive/folders/1DTWUYlI0-Nu4ZIY0GUOJPXfZaQIS6P4Y","web","Dokumentasi"],["Kuliah Umum UQI Studio","Google Drive","https://drive.google.com/drive/folders/1yjNcyoBhbBdoPj_cL_ZvaSkQDP1PYFpo","web","Dokumentasi"]]},draft,version;
 const view=$('#viewer'),ed=$('#editor'),fields=$('#fields'),statusEl=$('output'),key=$('#key');
 function url(value){
  if(value==='fxtools.html')return value;
@@ -44,12 +38,16 @@ function url(value){
 }
 function render(){
  document.title=data.name+' — Portofolio';
- $('header b').replaceChildren(data.name,make('span','✳'));
+ $('header b').replaceChildren('aab',make('span','✦'));
  $('#role').textContent='✳ '+data.role;
  $('h1').replaceChildren(data.name,make('span','.'));
  $('#bio').textContent=data.bio;
  $('#credit').textContent='© '+new Date().getFullYear()+' '+data.name;
- const list=data.links.filter(l=>url(l[2]));
+ const all=data.links.filter(l=>url(l[2]));
+ const tabs=['Semua',...new Set(all.map(l=>l[4]||'Lainnya'))];
+ if(!tabs.includes(filter))filter='Semua';
+ $('#tabs').replaceChildren(...tabs.map(t=>{let b=make('button',t);b.setAttribute('aria-pressed',t===filter);b.onclick=()=>{filter=t;render()};return b}));
+ const list=all.filter(l=>filter==='Semua'||(l[4]||'Lainnya')===filter);
  $('#count').textContent=String(list.length).padStart(2,'0')+' tautan';
  $('.grid').replaceChildren();
  for(const l of list){
@@ -57,6 +55,10 @@ function render(){
  if(name==='Fayles Music'){icon.textContent='♫';icon.style.background='#6746dc'}
  if(name==='FXTools')icon.style.background='#eb481c';
  if(name==='LinkedIn'){icon.textContent='in';icon.style.background='#0a66c2'}
+ const cover={'https://s.id/portofolioaffandi':0,'https://s.id/videofann':33}[l[2]];
+ if(cover!==undefined){let pic=make('img');pic.src=images[cover];pic.alt='';b.append(pic);b.dataset.feature='yes';icon.hidden=true}
+ else if(l[4]==='Dokumentasi')icon.textContent='▤';
+ else if(l[4]==='Video')icon.textContent='▶';
  d.append(make('strong',name),make('span',desc));b.className='row';b.append(icon,d,make('em','→'));b.onclick=()=>show(l);$('.grid').append(b)
  }
 }
@@ -66,10 +68,24 @@ function show([name,desc,link,mode]){
  box.replaceChildren(make('p',desc));
  const web=mode==='web'&&!/(^|\.)(linkedin|github)\.com$/i.test(new URL(href,location.href).hostname);
  view.classList.toggle('wide',web);
- if(web){
+ if(link==='https://s.id/portofolioaffandi'||link==='https://s.id/videofann'){
+ const pics=link.endsWith('videofann')?images.slice(33):images.slice(0,33);
+ const gallery=make('div');gallery.className='photos';
+ pics.forEach((src,i)=>{let b=make('button'),img=make('img');img.loading='lazy';img.src=src;img.alt=name+' '+(i+1);b.append(img);b.onclick=()=>{b.classList.toggle('full');b.scrollIntoView({block:'nearest'})};gallery.append(b)});box.append(gallery)
+ }else if(web){
  const frame=make('iframe');frame.title=name;frame.referrerPolicy='no-referrer';
  frame.setAttribute('sandbox',link==='fxtools.html'?'allow-scripts allow-same-origin allow-downloads':'allow-scripts allow-forms allow-downloads');
- frame.src=href;box.append(frame,make('p','Jika situs membatasi pratinjau, gunakan tombol di bawah.'))
+ const u=new URL(href,location.href);
+ frame.src=href;
+ if(u.hostname==='youtu.be'){
+ frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(u.pathname.slice(1));
+ frame.referrerPolicy='strict-origin';frame.allowFullscreen=true;
+ frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-presentation')
+ }
+ if(u.hostname==='drive.google.com'&&u.pathname.startsWith('/drive/folders/')){
+ frame.src='https://drive.google.com/embeddedfolderview?id='+encodeURIComponent(u.pathname.split('/')[3])+'#grid';
+ frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-popups')
+ }box.append(frame,make('p','Jika situs membatasi pratinjau, gunakan tombol di bawah.'))
  }else{
  if(href==='https://github.com/affanndi'){const img=make('img');img.src='https://avatars.githubusercontent.com/u/320687968?v=4';img.alt='GitHub';box.prepend(img)}
  box.append(make('h3',data.name+' · '+data.role),make('p',data.bio),make('p',href))
@@ -91,7 +107,7 @@ function edit(){
  field(fields,'Nama',draft,'name');field(fields,'Bidang',draft,'role');field(fields,'Tentang saya',draft,'bio','textarea');
  draft.links.forEach((item,i)=>{
  const group=make('fieldset');group.append(make('legend','Tautan '+(i+1)));
- field(group,'Judul',item,0);field(group,'Deskripsi',item,1,'textarea');field(group,'URL HTTPS · kosongkan untuk sembunyikan',item,2);field(group,'Tampilan · GitHub dan LinkedIn selalu berupa kartu',item,3,'select');
+ item[4]??='Lainnya';field(group,'Kategori',item,4);field(group,'Judul',item,0);field(group,'Deskripsi',item,1,'textarea');field(group,'URL HTTPS · kosongkan untuk sembunyikan',item,2);field(group,'Tampilan · GitHub dan LinkedIn selalu berupa kartu',item,3,'select');
  function action(t,fn){const b=make('button',t);b.type='button';b.onclick=()=>{fn();edit()};group.append(b)}
  const move=j=>draft.links.splice(j,0,...draft.links.splice(i,1));
  if(i)action('↑ Naik',()=>move(i-1));
