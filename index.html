@@ -21,8 +21,8 @@ body{background:#f3f6fb;color:#141b2d;--orange:#315aff;font-family:Inter,"Segoe 
 .rail{position:relative;display:flex;overflow:auto;gap:8px;padding:4px;margin-bottom:12px}.rail button{flex:0 0 17%;min-width:76px;border-radius:9px;overflow:hidden;opacity:.68}.rail [aria-pressed=true]{outline:3px solid #315aff;opacity:1}
 #viewer:has(.expanded){width:100%;max-width:none;max-height:100dvh;height:100dvh;border-radius:0;background:#0c1120;color:white;padding:10px}#viewer:has(.expanded) h2{font-size:18px}#viewer:has(.expanded) :is(#detail>p,#detail>.line,a){display:none}.expanded .zoom{cursor:zoom-out}#detail .expanded .stage img{height:calc(100dvh - 195px);aspect-ratio:auto}.expanded .rail button{flex-basis:100px}.expanded .rail{justify-content:safe center}
 @media(max-width:480px){.tiles{grid-template-columns:1fr}#detail .line button{padding:9px;font-size:12px}}
-.liCard{display:block;text-align:left;background:white;border:1px solid #dce4ed;border-radius:19px;overflow:hidden;grid-column:1/-1;color:#14263b;width:100%;overflow-wrap:anywhere}.liCover{height:110px;background:#0a5689 url('https://cdn.s.id/images/60229e40-c7fa-4fbc-91ad-1ae7bc3288f1_1000x384.png') center/cover;text-align:right;padding:12px}.liCover b{display:inline-block;background:#fff;color:#0a66c2;font:bold 17px Arial;letter-spacing:-.8px;padding:5px 9px;border-radius:6px}.liBody{padding:0 20px 20px}.liCard .liPhoto,#detail .liPhoto{width:88px;height:88px;margin:-46px 0 6px;border:4px solid white;border-radius:50%;display:block;object-fit:cover;background:white}.liBody strong{font-size:23px;letter-spacing:-.04em}.liBody p{font-size:15px;max-width:none;margin:4px 0}.liBody h3{font-size:17px;margin:16px 0 5px}.liBody span{display:inline-block;color:#085da9;font-size:14px;font-weight:600;margin-top:8px}.liTags span{padding:5px 10px;border-radius:16px;background:#edf5ff;margin-right:5px;font-size:13px}button.liCard:hover{border-color:#0a66c2}#viewer:has(.liCard) a{background:#0a66c2}
-.liBody section{border-top:1px solid #e0e6ec;margin-top:16px}.liBody section p{margin-bottom:12px}.liBody section b{font-size:16px;letter-spacing:-.02em;color:#152b42}.liBody section div{font-size:14px}#viewer:has(.liCard)>.line{position:sticky;top:-22px;background:#f6f8ff;padding:10px 0;z-index:1}#viewer:has(.liCard) a{position:sticky;bottom:0;box-shadow:0 3px 14px #0002}#viewer:has(.liCard) .liBody{padding-bottom:45px}#editor textarea{min-height:96px}</style>
+.liCard{display:block;text-align:left;background:white;border:1px solid #dce4ed;border-radius:19px;overflow:hidden;grid-column:1/-1;color:#14263b;width:100%;overflow-wrap:anywhere}.liCover{height:110px;background:#0a5689 url('https://cdn.s.id/images/60229e40-c7fa-4fbc-91ad-1ae7bc3288f1_1000x384.png') center/cover;text-align:right;padding:12px}.liCover b{display:inline-block;background:#fff;color:#0a66c2;font:bold 17px Arial;letter-spacing:-.8px;padding:5px 9px;border-radius:6px}.liBody{padding:0 20px 20px}.liCard .liPhoto,#detail .liPhoto{width:88px;height:88px;margin:-46px 0 6px;border:4px solid white;border-radius:50%;display:block;object-fit:cover;background:white}.liBody strong{font-size:23px;letter-spacing:-.04em}.liBody p{font-size:15px;max-width:none;margin:4px 0}.liBody h3{font-size:17px;margin:16px 0 5px}.liBody span{display:inline-block;color:#085da9;font-size:14px;font-weight:600;margin-top:8px}.liTags span{padding:5px 10px;border-radius:16px;background:#edf5ff;margin-right:5px;font-size:13px}a.liCard:hover{border-color:#0a66c2}#viewer:has(.liCard) a{background:#0a66c2}
+#linkedin{scroll-margin:24px}.liCard:hover .liBody span{text-decoration:underline}#editor textarea{min-height:96px}</style>
 <header><b>affan<span>✳</span></b><nav><a href="#links">Karya & tautan</a><button class="pill" id="admin">⚙ Dashboard</button></nav></header>
 <main>
 <section class="hero"><div><img class="portrait" alt="" src="https://cdn.s.id/images/b3bdfedb-7286-4f46-8708-7b1a5e10772a_500x500.png"><small id="role"></small><h1></h1><p id="bio"></p></div>
@@ -90,31 +90,13 @@ function mapDetail(i){
  $('#viewer a').textContent='Main di Roblox ↗';
  if(!view.open)view.showModal();view.scrollTop=0
 }
-const linkedURL='https://www.linkedin.com/in/affandi-ahnaf-bahtiar-28b7b437a';
-const liSections={"linkedinLocation":["Lokasi","Cilacap, Jawa Tengah, Indonesia"],"linkedinAbout":["Tentang","Hello! I’m Affandi Ahnaf, a Multimedia Engineering student with an interest in design, visual storytelling, and digital creation.\n\nI love exploring different ways to express ideas through visuals, whether it’s graphic design, photography, video editing, 3d blender, or creating virtual worlds in Roblox Studio. For me, every project is a chance to try something new and bring an idea to life.\n\nCurious by nature, creative by passion."],"linkedinWork":["Pengalaman pilihan","Developer Maps Qurokite | Quila Studio\nNov 2026 – sekarang\n\nOwner & Developer | Cilacap Roblox\nOkt 2025 – sekarang\n\nDeveloper Maps Get Fish | Mudagen Universe\nFeb 2026 – Mar 2026\n\nSpesialis Marketing & Business Partner | tenx apparel\nOkt 2025 – sekarang"],"linkedinSchool":["Pendidikan","Politeknik Negeri Cilacap\nTeknologi Rekayasa Multimedia · Sejak Juli 2024"]};
-function linkedCard(compact){
- const card=make(compact?'button':'section'),cover=make('div'),photo=$('.portrait').cloneNode(),inside=make('div');
- card.className='liCard';cover.className='liCover';inside.className='liBody';
+function isLinked(href){const u=new URL(url(href)||'.',location.href);return (u.hostname==='linkedin.com'||u.hostname.endsWith('.linkedin.com'))&&u.pathname.startsWith('/in/')}
+function linkedCard(href){
+ const card=make('a'),cover=make('div'),photo=$('.portrait').cloneNode(),inside=make('div');
+ card.href=url(href);card.className='liCard';cover.className='liCover';inside.className='liBody';
  cover.append(make('b','LinkedIn'));photo.className='liPhoto';
  inside.append(photo,make('strong',data.linkedinName||'Affandi Ahnaf Bahtiar'),make('p',data.linkedinHeadline||'Panitia sidang LPJ di Badan Perwakilan Mahasiswa Politeknik Negeri Cilacap'));
- if(compact)inside.append(make('span','Lihat pratinjau profil →'));
- else{
- const tags=make('div');tags.className='liTags';
- for(const skill of (data.linkedinSkills||'3D Modeling, Roblox Studio, Blender, Desain Grafis, Fotografi, Pengeditan Video').split(',').filter(s=>s.trim()))tags.append(make('span',skill.trim()));
- for(const [key,[label,value]] of Object.entries(liSections)){
- const txt=data[key]??value;if(!txt)continue;
- if(key==='linkedinLocation'){inside.append(make('p',txt));continue}
- const block=make('section');block.append(make('h3',label));
- for(const part of txt.split('\n\n')){
- const p=make('p',part);
- if(key==='linkedinWork'||key==='linkedinSchool'){const [title,...lines]=part.split('\n');p.replaceChildren(make('b',title),...lines.map(line=>make('div',line)))}
- block.append(p)
- }
- inside.append(block)
- }
- inside.append(make('h3','Keahlian'),tags)
- }
- card.append(cover,inside);return card
+ inside.append(make('span','Lihat profil ↗'));card.append(cover,inside);return card
 }
 function render(){
  document.title=data.name+' — Portofolio';
@@ -131,7 +113,7 @@ function render(){
  $('#count').textContent=String(list.length).padStart(2,'0')+' tautan';
  $('.grid').replaceChildren();
  for(const l of list){
- if(l[2]===linkedURL){const c=linkedCard(true);c.onclick=()=>show(l);$('.grid').append(c);continue}
+ if(isLinked(l[2])){const c=linkedCard(l[2]);if(!$('#linkedin'))c.id='linkedin';$('.grid').append(c);continue}
  if(l[2]==='https://www.roblox.com/share/g/439066923'){
  const group=make('section'),head=make('div'),title=make('div'),link=make('button','Lihat grup ↗'),tiles=make('div');
  group.className='maps';head.className='line';tiles.className='tiles';
@@ -158,9 +140,7 @@ function show([name,desc,link,mode]){
  box.replaceChildren(make('p',desc));
  const web=mode==='web'&&!/(^|\.)(linkedin|github)\.com$/i.test(new URL(href,location.href).hostname);
  view.classList.toggle('wide',web);
- if(link===linkedURL){
- box.replaceChildren(linkedCard(false));$('#viewer h2').textContent='Pratinjau profil';$('#viewer a').textContent='Buka profil di LinkedIn ↗';
- }else if(link==='https://s.id/portofolioaffandi'||link==='https://s.id/videofann'){
+ if(link==='https://s.id/portofolioaffandi'||link==='https://s.id/videofann'){
  const pics=link.endsWith('videofann')?images.slice(33):images.slice(0,33);
  const gallery=make('div');gallery.className='photos';
  pics.forEach((src,i)=>{let b=make('button'),img=make('img');img.loading='lazy';img.src=src;img.alt=name+' '+(i+1);b.append(img);b.onclick=()=>{b.classList.toggle('full');b.scrollIntoView({block:'nearest'})};gallery.append(b)});box.append(gallery)
@@ -199,12 +179,11 @@ function edit(){
  field(fields,'Nama',draft,'name');field(fields,'Bidang',draft,'role');field(fields,'Tentang saya',draft,'bio','textarea');
  draft.links.forEach((item,i)=>{
  const group=make('fieldset');group.append(make('legend','Tautan '+(i+1)));
- if(item[2]===linkedURL){
- draft.linkedinName??='Affandi Ahnaf Bahtiar';draft.linkedinHeadline??='Panitia sidang LPJ di Badan Perwakilan Mahasiswa Politeknik Negeri Cilacap';draft.linkedinSkills??='3D Modeling, Roblox Studio, Blender, Desain Grafis, Fotografi, Pengeditan Video';
- field(group,'Nama di pratinjau LinkedIn',draft,'linkedinName');field(group,'Headline LinkedIn',draft,'linkedinHeadline');for(const [k,[label,value]] of Object.entries(liSections)){draft[k]??=value;field(group,label,draft,k,'textarea')}
- field(group,'Keahlian (pisahkan dengan koma)',draft,'linkedinSkills','textarea')
+ if(isLinked(item[2])){
+ draft.linkedinName??='Affandi Ahnaf Bahtiar';draft.linkedinHeadline??='Panitia sidang LPJ di Badan Perwakilan Mahasiswa Politeknik Negeri Cilacap';
+ field(group,'Nama di banner LinkedIn',draft,'linkedinName');field(group,'Headline LinkedIn',draft,'linkedinHeadline');
  }
- item[4]??='Lainnya';field(group,'Kategori',item,4);field(group,'Judul',item,0);field(group,'Deskripsi',item,1,'textarea');field(group,'URL HTTPS · kosongkan untuk sembunyikan',item,2);field(group,'Tampilan · GitHub dan LinkedIn selalu berupa kartu',item,3,'select');
+ item[4]??='Lainnya';field(group,'Kategori',item,4);field(group,'Judul',item,0);field(group,'Deskripsi',item,1,'textarea');field(group,'URL HTTPS · kosongkan untuk sembunyikan',item,2);if(!isLinked(item[2]))field(group,'Tampilan · GitHub selalu berupa kartu',item,3,'select');
  function action(t,fn){const b=make('button',t);b.type='button';b.onclick=()=>{fn();edit()};group.append(b)}
  const move=j=>draft.links.splice(j,0,...draft.links.splice(i,1));
  if(i)action('↑ Naik',()=>move(i-1));
@@ -240,5 +219,5 @@ $('#publish').onclick=async()=>{
  }catch(e){statusEl.textContent=e.message}finally{button.disabled=false}
 };
 $('#admin').disabled=true;
-fetch('./profile.json',{cache:'no-store'}).then(r=>r.json()).then(c=>{data=c;version=JSON.stringify(c);render()}).catch(()=>{version=null}).finally(()=>{ $('#admin').disabled=false;const profile=data.links.find(l=>l[2]===linkedURL);if(location.hash==='#linkedin'&&profile&&!ed.open&&!view.open)show(profile) });
+fetch('./profile.json',{cache:'no-store'}).then(r=>r.json()).then(c=>{data=c;version=JSON.stringify(c);render()}).catch(()=>{version=null}).finally(()=>{ $('#admin').disabled=false;if(location.hash==='#linkedin')$('#linkedin')?.scrollIntoView({block:'center'}) });
 </script></html>
