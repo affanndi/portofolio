@@ -22,26 +22,20 @@ body{background:#f3f6fb;color:#141b2d;--orange:#315aff;font-family:Inter,"Segoe 
 #viewer:has(.expanded){width:100%;max-width:none;max-height:100dvh;height:100dvh;border-radius:0;background:#0c1120;color:white;padding:10px}#viewer:has(.expanded) h2{font-size:18px}#viewer:has(.expanded) :is(#detail>p,#detail>.line,a){display:none}.expanded .zoom{cursor:zoom-out}#detail .expanded .stage img{height:calc(100dvh - 195px);aspect-ratio:auto}.expanded .rail button{flex-basis:100px}.expanded .rail{justify-content:safe center}
 @media(max-width:480px){.tiles{grid-template-columns:1fr}#detail .line button{padding:9px;font-size:12px}}
 .liCard{display:block;text-align:left;background:white;border:1px solid #dce4ed;border-radius:19px;overflow:hidden;grid-column:1/-1;color:#14263b;width:100%;overflow-wrap:anywhere}.liCover{height:110px;background:#0a5689 url('https://cdn.s.id/images/60229e40-c7fa-4fbc-91ad-1ae7bc3288f1_1000x384.png') center/cover;text-align:right;padding:12px}.liCover b{display:inline-block;background:#fff;color:#0a66c2;font:bold 17px Arial;letter-spacing:-.8px;padding:5px 9px;border-radius:6px}.liBody{padding:0 20px 20px}.liCard .liPhoto,#detail .liPhoto{width:88px;height:88px;margin:-46px 0 6px;border:4px solid white;border-radius:50%;display:block;object-fit:cover;background:white}.liBody strong{font-size:23px;letter-spacing:-.04em}.liBody p{font-size:15px;max-width:none;margin:4px 0}.liBody h3{font-size:17px;margin:16px 0 5px}.liBody span{display:inline-block;color:#085da9;font-size:14px;font-weight:600;margin-top:8px}.liTags span{padding:5px 10px;border-radius:16px;background:#edf5ff;margin-right:5px;font-size:13px}a.liCard:hover{border-color:#0a66c2}#viewer:has(.liCard) a{background:#0a66c2}
-#linkedin{scroll-margin:24px}.liCard:hover .liBody span{text-decoration:underline}#editor textarea{min-height:96px}#getfish .tiles button:first-child{grid-column:1/-1}#getfish .tiles img{aspect-ratio:5/3}#getfish .tiles button:nth-child(n+4) img{aspect-ratio:2.16}#getfish .tiles button:not(:first-child) span{position:absolute;clip-path:inset(50%)}#getfish{scroll-margin:16px}</style>
-<header><b>affan<span>✳</span></b><nav><a href="#links">Karya & tautan</a><button class="pill" id="admin">⚙ Dashboard</button></nav></header>
+#linkedin{scroll-margin:24px}.liCard:hover .liBody span{text-decoration:underline}#editor textarea{min-height:96px}#getfish .tiles button:first-child{grid-column:1/-1}#getfish .tiles img{aspect-ratio:5/3}#getfish .tiles button:nth-child(n+4) img{aspect-ratio:2.16}#getfish .tiles button:not(:first-child) span{position:absolute;clip-path:inset(50%)}#getfish{scroll-margin:16px}#tabs{flex-wrap:wrap;gap:7px;overflow:visible}#tabs button{padding:9px 13px;font-size:13px;font-weight:600}#tabs [aria-pressed=true]{box-shadow:0 4px 10px #244be721}.network{grid-column:1/-1;background:white;border:1px solid #dee5ee;border-radius:20px;padding:16px;min-width:0}.network .line{flex-wrap:wrap;gap:5px;margin-bottom:14px}.network .line a{font-weight:700;font-size:18px}.network .line span{color:#546483;font-size:14px}.network iframe{height:390px;margin:10px auto 0;display:block;max-width:540px;border:0}.strip{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.trio{grid-template-columns:repeat(3,1fr);margin-bottom:8px}.strip img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}.strip button{text-align:left;font-size:14px;font-weight:600}.strip span{display:block;margin-top:8px}.album img{object-fit:contain;background:#edf2fa;aspect-ratio:auto}.album{align-items:center}.maps:first-child .tiles:not(.album) button:first-child{grid-column:1/-1}.maps:first-child .tiles:not(.album) button:first-child span{font-size:19px}#detail .preview .stage img{object-fit:contain}header{height:68px}main{padding-top:32px}@media(max-width:720px){.hero{display:grid;grid-template-columns:1fr;padding:19px 0}.hero>div{display:grid;grid-template-columns:70px 1fr;column-gap:14px;align-items:center}.hero .portrait{width:70px;height:70px;grid-row:1/3;margin:0;border-radius:21px}.hero h1{font-size:clamp(26px,6.8vw,40px);margin:0}.hero #role{font-size:10px}.hero p{grid-column:1/-1;font-size:14px;margin-top:14px}#tabs button{padding:8px 11px}#count{font-size:10px}.maps{padding:12px}.network{padding:12px}#links h2{font-size:22px}}</style>
+<header><b>affan<span>✳</span></b><nav><a href="#links">Karya & tautan</a></nav></header>
 <main>
 <section class="hero"><div><img class="portrait" alt="" src="https://cdn.s.id/images/b3bdfedb-7286-4f46-8708-7b1a5e10772a_500x500.png"><small id="role"></small><h1></h1><p id="bio"></p></div>
 </section>
 <section id="links"><div class="line"><h2>Karya & tautan</h2><small id="count"></small></div><div id="tabs"></div><div class="grid"></div></section>
 </main><footer><span id="credit"></span><a href="#">Ke atas ↑</a></footer>
 <dialog id="viewer"><div class="line"><h2></h2><button>Tutup ×</button></div><div id="detail"></div><a target="_blank" rel="noopener noreferrer">Buka di tab baru ↗</a></dialog>
-<dialog id="editor"><div class="line"><h2>Dashboard</h2><button id="close">Tutup ×</button></div>
-<p>Hanya pemilik repo yang bisa menerbitkan perubahan. Pratinjau berlaku di tab ini sampai dimuat ulang.</p>
-<form><div id="fields"></div><button type="button" id="add">+ Tambah tautan</button> <button class="primary" type="submit">Pratinjau</button>
-<details><summary>Terbitkan melalui GitHub</summary>
-<p>Gunakan token fine-grained akun affanndi khusus repo portofolio dengan izin Contents read and write. Token hanya dikirim ke api.github.com saat menerbitkan dan tidak disimpan oleh situs. Perubahan akan menjadi publik setelah GitHub Pages selesai memperbarui situs.</p>
-<a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Buat token GitHub ↗</a>
-<label>Token GitHub<input type="password" autocomplete="off" id="key"></label><button id="publish" type="button" class="primary">Terbitkan</button></details><output></output></form></dialog>
+
 <script>
 const $=s=>document.querySelector(s), make=(tag,t='')=>{const e=document.createElement(tag);e.textContent=t;return e};
 const images=["https://cdn.s.id/images/1f22d5aa-a576-46da-92e0-67c0f3679178_1759x1055.webp.jpeg","https://cdn.s.id/images/332a900b-918a-41d7-af90-ce1a5e88633a_1950x1170.webp.jpeg","https://cdn.s.id/images/48eb5371-6906-406a-9abb-b191f0a28a49_1759x1055.webp.jpeg","https://cdn.s.id/images/b5468f3e-7719-445f-987e-bf4b4a8ce4a6_1957x903.png","https://cdn.s.id/images/0fc80ca1-267f-4d47-93f1-eae059521cc3_2532x1170.webp.png","https://cdn.s.id/images/cb87ed5e-5624-4f2a-bc53-9fb18b2a4e76_1859x857.png","https://cdn.s.id/images/6a96e712-9603-4db8-9d0f-d09e2e5d9f92_1957x903.png","https://cdn.s.id/images/71d5e654-b461-47a9-9595-8044e1847985_1600x739.webp.jpeg","https://cdn.s.id/images/55a7d255-c7c0-4b36-a129-88ae881bb281_980x551.webp.jpeg","https://cdn.s.id/images/14072e98-6eb9-4f4c-a981-364420b0fb8d_980x551.webp.jpeg","https://cdn.s.id/images/4ae69c61-95d3-45fa-89ab-3ff71c1d73bb_980x551.webp.jpeg","https://cdn.s.id/images/40107c40-d3d8-4bde-9694-1ac7061b11d4_980x551.webp.jpeg","https://cdn.s.id/images/ee0f8f7e-7d3d-47c4-938b-f1c8801b76a5_1920x1080.webp.jpeg","https://cdn.s.id/images/b0b2cbc4-d4f9-4f17-9d79-3ad7276ff462_2703x3380.webp.jpeg","https://cdn.s.id/images/703efd1a-fb13-4817-a6ba-631442a2ae42_692x980.webp.jpeg","https://cdn.s.id/images/64d7dd9d-ae81-4bbd-a8b8-265cefff1bb8_2747x3435.webp.jpeg","https://cdn.s.id/images/6b7fb2f9-779b-49b2-885f-04360704cc81_2609x3263.webp.jpeg","https://cdn.s.id/images/898d877d-8fe0-4be2-9404-0940ec793b92_784x980.webp.jpeg","https://cdn.s.id/images/e1890733-fddc-486e-a076-50ec45c32095_980x170.png","https://cdn.s.id/images/b3d292f3-502b-4525-b710-d5af184f7a5c_691x980.png","https://cdn.s.id/images/dd1ca1fc-088a-496e-9259-48541424ea28_690x980.png","https://cdn.s.id/images/5740f837-fd1a-4a0b-948b-bef51bcf90d8_702x980.png","https://cdn.s.id/images/9b212c63-9810-4d38-ab95-5f1da5e4a3e2_980x980.webp.jpeg","https://cdn.s.id/images/548f6461-6519-4859-a7c4-7e0cbaf26b30_980x980.webp.jpeg","https://cdn.s.id/images/008dd7ae-8955-4896-9965-87493f67034a_783x980.webp.jpeg","https://cdn.s.id/images/be8aeb6a-5a5f-4fbd-abe9-ac7b709da587_783x980.webp.jpeg","https://cdn.s.id/images/c3178801-0d2a-41d6-9529-880eb11383de_783x980.webp.jpeg","https://cdn.s.id/images/fc6233b4-6113-4488-8b8e-329e09f53ba5_980x979.webp.jpeg","https://cdn.s.id/images/ac203588-62e8-4a68-9590-a36a7e2e842f_980x980.webp.jpeg","https://cdn.s.id/images/10375c1f-90cd-44ce-9d01-de46ef36fbaa_980x980.webp.jpeg","https://cdn.s.id/images/00b99462-2048-476e-877a-bf9c901f11db_979x980.webp.jpeg","https://cdn.s.id/images/01967a83-28cd-4499-a62a-49b13200a6d9_980x980.webp.jpeg","https://cdn.s.id/images/5d649a94-6135-43cf-900d-c420b2f04842_980x551.webp.jpeg","https://cdn.s.id/images/84e90dca-a71b-4b1b-aa95-699ac3c872c0_2325x3100.webp.jpeg","https://cdn.s.id/images/0880f2d7-e775-419a-a5fd-fed59ab9c9f9_734x980.webp.jpeg","https://cdn.s.id/images/ebfd12b1-ed88-49cf-94bd-f25d7faf9a4e_734x980.webp.jpeg","https://cdn.s.id/images/ca88ad82-35e8-4bd3-afa4-ccc61150f44e_734x980.webp.jpeg"];
-let filter='Semua',data={"name":"Affandi Ahnaf B","role":"Roblox Developer & 3D Artist","bio":"Aku membangun dunia di Roblox, dari Titik Nol Cilacap sampai Pantai Teluk Penyu. Di luar Roblox, aku membuat aplikasi, mendesain, dan mendokumentasikan acara lewat foto dan video.","links":[["3D, Roblox & Desain","Model Blender, peta Roblox, dan desain grafis","https://s.id/portofolioaffandi","card","Karya"],["Foto & Video","Fotografi, dokumentasi, dan penyuntingan","https://s.id/videofann","card","Karya"],["Cilacap Roblox","Map buatanku","https://www.roblox.com/share/g/439066923","card","Karya"],["Podcast Politeknik Negeri Cilacap","YouTube","https://youtu.be/K-fWDabK6Tw?si=kt7-dj5eb5crnlta","web","Video"],["LinkedIn","Affandi Ahnaf B","https://www.linkedin.com/in/affandi-ahnaf-bahtiar-28b7b437a","card","Sosial"],["Cilacap Roblox","TikTok · @affanstudio_","https://www.tiktok.com/@affanstudio_?is_from_webapp=1&sender_device=pc","card","Sosial"],["YouTube","Affandiahnaf","https://youtube.com/c/Affandiahnaf","card","Sosial"],["Instagram","Beranda Instagram","https://instagram.com/","card","Sosial"],["GitHub","@affanndi · Kode dan proyek publik","https://github.com/affanndi","card","Sosial"],["Fayles Music","Pemutar musik untuk Android dan Windows","https://affanndi.github.io/fayles/","web","Aplikasi"],["FXTools","Kumpulan alat digital dalam satu ruang","fxtools.html","web","Aplikasi"],["GetFish","Roblox · 3D modeling","https://www.roblox.com/share?code=bf0d4f95a1eb704c91a1af3e864faeeb&type=ExperienceDetails&stamp=1771178089380","card","Karya"],["Titik Nol Cilacap","Pantai Kemiren & Teluk Penyu · Roblox","https://linktr.ee/cilacaproblox","web","Karya"],["Video pilihan","YouTube","https://youtu.be/wpKFBWZ3Xrc","web","Video"],["Portofolio Video Caffee","YouTube","https://youtu.be/pDiNqVtBpz0","web","Video"],["Company Profile BPM PNC","YouTube","https://youtu.be/r2qa_A52bJ0","web","Video"],["Feeds & Reels TRMC","Instagram · @trmcpnc","https://www.instagram.com/trmcpnc?igsh=MzZvd3kyNWxuMnp5","card","Video"],["Editing konten multimedia","Google Drive","https://drive.google.com/drive/folders/1ac32VLcf0DViOAk0POJr8RmGUA1DGwhP","web","Dokumentasi"],["Panitia Emicon","Google Drive","https://drive.google.com/drive/folders/1PdRBg99CLx_TeOAorlOGNIdXP86YRs5w","web","Dokumentasi"],["Peserta Emicon","Google Drive","https://drive.google.com/drive/folders/1FRhk9wUjHnDATePMUBQgNSjyvLn6i5Qs","web","Dokumentasi"],["Foto bersama final Emicon","Google Drive","https://drive.google.com/drive/folders/1upolpe-pkDk3Budn9THslrVHaRa2TlFD","web","Dokumentasi"],["Video Jaksa","Google Drive","https://drive.google.com/drive/folders/1gHxf-DHLHTNNAtSLKaB110UmAquaLfc0","web","Dokumentasi"],["Jaksa Masuk Kampus","Google Drive","https://drive.google.com/drive/folders/1DxAadtiiWpaTCjhUbq8NJZivNF8NV3El","web","Dokumentasi"],["TOEFL PNC 2024","Google Drive","https://drive.google.com/drive/folders/1vsn79x_Us88eWPtsK2hAuYHnezH1eYFp","web","Dokumentasi"],["Rapat Tahunan IOM 2024","Google Drive","https://drive.google.com/drive/folders/1DTWUYlI0-Nu4ZIY0GUOJPXfZaQIS6P4Y","web","Dokumentasi"],["Kuliah Umum UQI Studio","Google Drive","https://drive.google.com/drive/folders/1yjNcyoBhbBdoPj_cL_ZvaSkQDP1PYFpo","web","Dokumentasi"]]},draft,version;
-const view=$('#viewer'),ed=$('#editor'),fields=$('#fields'),statusEl=$('output'),key=$('#key');
+let filter=location.hash==='#linkedin'?'Sosial':'Roblox',data={"name":"Affandi Ahnaf B","role":"Roblox Developer & 3D Artist","bio":"Aku membangun dunia di Roblox, dari Titik Nol Cilacap sampai Pantai Teluk Penyu. Di luar Roblox, aku membuat aplikasi, mendesain, dan mendokumentasikan acara lewat foto dan video.","links":[["3D Blender","Model dan render","https://s.id/portofolioaffandi","card","3D Blender","blender"],["Fotografi","Fotografi, dokumentasi, dan penyuntingan","https://s.id/videofann","card","Foto","photo"],["Cilacap Roblox","Map buatanku","https://www.roblox.com/share/g/439066923","card","Roblox"],["Podcast Politeknik Negeri Cilacap","YouTube","https://youtu.be/K-fWDabK6Tw?si=kt7-dj5eb5crnlta","web","Video"],["LinkedIn","Affandi Ahnaf B","https://www.linkedin.com/in/affandi-ahnaf-bahtiar-28b7b437a","card","Sosial"],["TikTok · Cilacap Roblox","@affanstudio_","https://www.tiktok.com/@affanstudio_?is_from_webapp=1&sender_device=pc","card","Sosial"],["YouTube","@Affandiahnaf","https://youtube.com/c/Affandiahnaf","card","Sosial"],["Instagram","@appanndii","https://www.instagram.com/appanndii/","card","Sosial"],["GitHub","@affanndi · Kode dan proyek publik","https://github.com/affanndi","card","Sosial"],["Fayles Music","Pemutar musik untuk Android dan Windows","https://affanndi.github.io/fayles/","web","Aplikasi"],["FXTools","Kumpulan alat digital dalam satu ruang","fxtools.html","web","Aplikasi"],["GetFish","Roblox · 3D modeling","https://www.roblox.com/share?code=bf0d4f95a1eb704c91a1af3e864faeeb&type=ExperienceDetails&stamp=1771178089380","card","Roblox"],["Di balik map Cilacap","Pantai Kemiren & Teluk Penyu · Roblox","https://linktr.ee/cilacaproblox","web","Roblox","cilacap"],["Video pilihan","YouTube","https://youtu.be/wpKFBWZ3Xrc","web","Video"],["Portofolio Video Caffee","YouTube","https://youtu.be/pDiNqVtBpz0","web","Video"],["Company Profile BPM PNC","YouTube","https://youtu.be/r2qa_A52bJ0","web","Video"],["Feeds & Reels TRMC","Instagram · @trmcpnc","https://www.instagram.com/trmcpnc?igsh=MzZvd3kyNWxuMnp5","card","Video"],["Editing konten multimedia","Google Drive","https://drive.google.com/drive/folders/1ac32VLcf0DViOAk0POJr8RmGUA1DGwhP","web","Dokumentasi"],["Panitia Emicon","Google Drive","https://drive.google.com/drive/folders/1PdRBg99CLx_TeOAorlOGNIdXP86YRs5w","web","Dokumentasi"],["Peserta Emicon","Google Drive","https://drive.google.com/drive/folders/1FRhk9wUjHnDATePMUBQgNSjyvLn6i5Qs","web","Dokumentasi"],["Foto bersama final Emicon","Google Drive","https://drive.google.com/drive/folders/1upolpe-pkDk3Budn9THslrVHaRa2TlFD","web","Dokumentasi"],["Video Jaksa","Google Drive","https://drive.google.com/drive/folders/1gHxf-DHLHTNNAtSLKaB110UmAquaLfc0","web","Dokumentasi"],["Jaksa Masuk Kampus","Google Drive","https://drive.google.com/drive/folders/1DxAadtiiWpaTCjhUbq8NJZivNF8NV3El","web","Dokumentasi"],["TOEFL PNC 2024","Google Drive","https://drive.google.com/drive/folders/1vsn79x_Us88eWPtsK2hAuYHnezH1eYFp","web","Dokumentasi"],["Rapat Tahunan IOM 2024","Google Drive","https://drive.google.com/drive/folders/1DTWUYlI0-Nu4ZIY0GUOJPXfZaQIS6P4Y","web","Dokumentasi"],["Kuliah Umum UQI Studio","Google Drive","https://drive.google.com/drive/folders/1yjNcyoBhbBdoPj_cL_ZvaSkQDP1PYFpo","web","Dokumentasi"],["Desain","Desain grafis","https://s.id/portofolioaffandi","card","Desain","design"]]},draft,version;
+const view=$('#viewer');
 function url(value){
  if(value==='fxtools.html')return value;
  try{const u=new URL(value);if(u.protocol==='https:'&&!u.username&&!u.password)return u.href}catch{}
@@ -107,13 +101,45 @@ function render(){
  $('#bio').textContent=data.bio;
  $('#credit').textContent='© '+new Date().getFullYear()+' '+data.name;
  const all=data.links.filter(l=>url(l[2]));
- const tabs=['Semua',...new Set(all.map(l=>l[4]||'Lainnya'))];
- if(!tabs.includes(filter))filter='Semua';
- $('#tabs').replaceChildren(...tabs.map(t=>{let b=make('button',t);b.setAttribute('aria-pressed',t===filter);b.onclick=()=>{filter=t;render()};return b}));
- const list=all.filter(l=>filter==='Semua'||(l[4]||'Lainnya')===filter);
- $('#count').textContent=String(list.length).padStart(2,'0')+' tautan';
+ const keys=new Set(all.map(l=>l[4]||'Lainnya'));
+ const tabs=[...new Set(['Roblox','Sosial','Video','Foto','Aplikasi','Dokumentasi','3D Blender','Desain',...keys])].filter(k=>keys.has(k));
+ if(!tabs.includes(filter))filter=tabs[0];
+ $('#tabs').replaceChildren(...tabs.map(t=>{let b=make('button',t);b.setAttribute('aria-pressed',t===filter);b.onclick=()=>{filter=t;history.replaceState(null,'',location.pathname+location.search);render()};return b}));
+ const list=all.filter(l=>(l[4]||'Lainnya')===filter);
+ $('#links h2').textContent=filter==='Roblox'?'Roblox Studio':filter||'Portofolio';
+ $('#count').textContent=filter==='Roblox'?'Cilacap · GetFish':'';
  $('.grid').replaceChildren();
  for(const l of list){
+ const sets={blender:[8,13],design:[13,33],photo:[33,37],cilacap:[5,8]};
+ if(Object.hasOwn(sets,l[5])){
+ const pics=images.slice(...sets[l[5]]),section=make('section'),tiles=make('div');section.className='maps';tiles.className='tiles album';
+ section.append(make('h3',l[0]),make('p',l[1]),tiles);
+ pics.forEach((src,j)=>{let b=make('button'),pic=make('img');pic.loading='lazy';pic.alt=l[0]+' '+(j+1);pic.src=src;b.append(pic);tiles.append(b);
+ b.onclick=()=>{const panel=gallery(null,pics);view.classList.remove('wide');$('#viewer h2').textContent=l[0];$('#detail').replaceChildren(panel);$('#viewer a').href=url(l[2]);$('#viewer a').textContent='Lihat sumber ↗';view.showModal();panel.querySelectorAll('.rail button')[j]?.click();view.scrollTop=0}
+ });$('.grid').append(section);continue
+ }
+ const u=new URL(l[2],location.href),host=u.hostname.replace(/^www\./,'');
+ if(filter==='Sosial'&&['instagram.com','tiktok.com','youtube.com'].includes(host)){
+ const card=make('article'),link=make('a',l[0]+' ↗'),bar=make('div');card.className='network';bar.className='line';link.href=url(l[2]);bar.append(link,make('span',l[1]));card.append(bar);
+ const strip=make('div');strip.className='strip';
+ if(host==='youtube.com'){
+ for(const [id,title] of [['Z0fD54RFLxo','Teluk Penyu'],['KwCsCinpLAI','Titik 0 Cilacap']]){
+ const b=make('button'),img=make('img');img.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';img.alt='';b.append(img,make('span','▶ '+title));b.onclick=()=>show([title,'Kolaborasi · AmastaRisel dan Affandi ahnaf','https://youtu.be/'+id,'web']);strip.append(b)
+ }
+ }else{
+ const ig=host==='instagram.com';strip.classList.add('trio');
+ for(const img of ig?images.slice(33,36):games.slice(0,3).map(g=>mapArt(g))){
+ const pic=ig?make('img'):img;if(ig)pic.src=img;pic.alt='';strip.append(pic)
+ }
+ const a=make('a');a.href=link.href;a.setAttribute('aria-label',l[0]);a.append(strip);card.append(a,make('small',ig?'Fotografi · Pilihan portofolio':'Cilacap Roblox · Pilihan map'));
+ const handle=u.pathname.split('/')[1].replace(/^@/,'');
+ if(/^[\w.]+$/.test(handle)){
+ const frame=make('iframe');frame.title=l[0];frame.loading='lazy';frame.src=ig?'https://www.instagram.com/'+handle+'/embed/':'https://www.tiktok.com/embed/@'+handle;
+ frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-popups');card.append(frame)}
+ }
+ if(host==='youtube.com')card.append(strip);
+ $('.grid').append(card);continue
+ }
  if(l[2].includes('bf0d4f95a1eb704c91a1af3e864faeeb')){
  const section=make('section'),tiles=make('div'),photos=images.slice(0,5);
  section.id='getfish';section.className='maps';tiles.className='tiles';
@@ -187,57 +213,5 @@ function show([name,desc,link,mode]){
 $('#viewer button').onclick=()=>view.close();view.onclose=()=>$('#detail').replaceChildren();
 render();
 
-function field(parent,label,obj,k,type='input'){
- const wrap=make('label',label),el=make(type);
- if(type==='select')el.append(new Option('Kartu profil','card'),new Option('Situs di dalam halaman','web'));
- el.value=obj[k];el.required=k==='name'||k===0;
- el.oninput=()=>{obj[k]=el.value.trim();el.setCustomValidity(k===2&&obj[k]&&!url(obj[k])?'Gunakan alamat https:// yang valid':el.required&&!obj[k]?'Isi bagian ini':'')};
- wrap.append(el);parent.append(wrap)
-}
-function edit(){
- fields.replaceChildren();
- field(fields,'Nama',draft,'name');field(fields,'Bidang',draft,'role');field(fields,'Tentang saya',draft,'bio','textarea');
- draft.links.forEach((item,i)=>{
- const group=make('fieldset');group.append(make('legend','Tautan '+(i+1)));
- if(isLinked(item[2])){
- draft.linkedinName??='Affandi Ahnaf Bahtiar';draft.linkedinHeadline??='Panitia sidang LPJ di Badan Perwakilan Mahasiswa Politeknik Negeri Cilacap';
- field(group,'Nama di banner LinkedIn',draft,'linkedinName');field(group,'Headline LinkedIn',draft,'linkedinHeadline');
- }
- item[4]??='Lainnya';field(group,'Kategori',item,4);field(group,'Judul',item,0);field(group,'Deskripsi',item,1,'textarea');field(group,'URL HTTPS · kosongkan untuk sembunyikan',item,2);if(!isLinked(item[2]))field(group,'Tampilan · GitHub selalu berupa kartu',item,3,'select');
- function action(t,fn){const b=make('button',t);b.type='button';b.onclick=()=>{fn();edit()};group.append(b)}
- const move=j=>draft.links.splice(j,0,...draft.links.splice(i,1));
- if(i)action('↑ Naik',()=>move(i-1));
- if(i<draft.links.length-1)action('↓ Turun',()=>move(i+1));
- action('Hapus',()=>draft.links.splice(i,1));fields.append(group)
- })
-}
-$('#admin').onclick=()=>{draft=structuredClone(data);statusEl.textContent='';edit();ed.showModal()};
-$('#close').onclick=()=>ed.close();ed.onclose=()=>key.value='';
-$('#add').onclick=()=>{draft.links.push(['','','','web']);edit();$('fieldset:last-child input').focus()};
-$('form').onsubmit=e=>{e.preventDefault();data=draft;render();ed.close()};
-const api='https://api.github.com';
-$('#publish').onclick=async()=>{
- if(!$('form').reportValidity())return;
- const token=key.value.trim();key.value='';
- if(!token){statusEl.textContent='Masukkan token GitHub.';return}
- const snapshot=structuredClone(draft),button=$('#publish');
- button.disabled=true;statusEl.textContent='Memeriksa akun…';
- async function request(path,options={}){
- const res=await fetch(api+path,{...options,redirect:'error',cache:'no-store',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'}});
- if(!res.ok)throw Error('GitHub '+res.status+' · Periksa token dan izin repo. Jika versi berubah, muat ulang halaman.');
- return res.json()
- }
- try{
- if((await request('/user')).login!=='affanndi')throw Error('Hanya akun affanndi yang bisa menerbitkan.');
- const path='/repos/affanndi/portofolio/contents/profile.json',file=await request(path+'?ref=main');
- const current=new TextDecoder().decode(Uint8Array.from(atob(file.content),c=>c.charCodeAt(0)));
- if(!version||JSON.stringify(JSON.parse(current))!==version)throw Error('Versi GitHub berbeda. Muat ulang setelah pembaruan situs selesai.');
- const raw=JSON.stringify(snapshot,null,2);
- const content=btoa(Array.from(new TextEncoder().encode(raw),v=>String.fromCharCode(v)).join(''));
- await request(path,{method:'PUT',body:JSON.stringify({message:'Update portfolio via dashboard',branch:'main',sha:file.sha,content})});
- data=snapshot;version=JSON.stringify(data);render();statusEl.textContent='Tersimpan di GitHub. Tunggu pembaruan GitHub Pages.'
- }catch(e){statusEl.textContent=e.message}finally{button.disabled=false}
-};
-$('#admin').disabled=true;
-fetch('./profile.json',{cache:'no-store'}).then(r=>r.json()).then(c=>{data=c;version=JSON.stringify(c);render()}).catch(()=>{version=null}).finally(()=>{ $('#admin').disabled=false;if(location.hash==='#getfish')$('#getfish')?.scrollIntoView({block:'start'});if(location.hash==='#linkedin')$('#linkedin')?.scrollIntoView({block:'center'}) });
+fetch('./profile.json',{cache:'no-store'}).then(r=>r.json()).then(c=>{data=c;version=JSON.stringify(c);render()}).catch(()=>{version=null}).finally(()=>{ if(location.hash==='#getfish')$('#getfish')?.scrollIntoView({block:'start'});if(location.hash==='#sosial'){filter='Sosial';render()}if(location.hash==='#linkedin')$('#linkedin')?.scrollIntoView({block:'center'}) });
 </script></html>
