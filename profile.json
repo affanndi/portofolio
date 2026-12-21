@@ -1,0 +1,31 @@
+{
+  "name": "Affan",
+  "role": "Developer & Designer",
+  "bio": "Aku membuat aplikasi musik, merancang antarmuka, dan membangun alat digital untuk kebutuhan sehari-hari.",
+  "links": [
+    [
+      "Fayles Music",
+      "Pemutar musik untuk Android dan Windows",
+      "https://affanndi.github.io/fayles/",
+      "web"
+    ],
+    [
+      "FXTools",
+      "Kumpulan alat digital dalam satu ruang",
+      "fxtools.html",
+      "web"
+    ],
+    [
+      "GitHub",
+      "@affanndi · Kode dan proyek publik",
+      "https://github.com/affanndi",
+      "card"
+    ],
+    [
+      "LinkedIn",
+      "Profil profesional dan pengalaman kerja",
+      "",
+      "card"
+    ]
+  ]
+}
