@@ -131,6 +131,7 @@ function render(){
  avatar.alt='';avatar.onerror=()=>avatar.remove();
  if(mine)avatar.src='https://yt3.googleusercontent.com/2e7HqrUaWrqyL-7nqwzgsiozDmqnh_DaLWzEbf2nSeiKiBQvpnjOp1BrgY40yCKOHQ6G20zP7A=s160-c-k-c0x00ffffff-no-rj';
  info.append(make('small','YouTube'),make('strong',mine?'Affandi ahnaf':l[0]),make('span',l[1]));
+ if(mine){const count=make('span',(data.youtubeSubscribers||'3,03 ribu')+' subscriber');count.style.cssText='font-weight:600;color:#182034;margin-top:2px';info.append(count)}
  link.className='network ytProfile';link.replaceChildren(info,make('em','Lihat profil ↗'));if(mine)link.prepend(avatar);
  $('.grid').append(link);continue
  }else{
@@ -230,6 +231,7 @@ function edit(){
  field(fields,'Nama',draft,'name');field(fields,'Bidang',draft,'role');field(fields,'Tentang saya',draft,'bio','textarea');
  draft.links.forEach((item,i)=>{
  const group=make('fieldset');group.append(make('legend','Tautan '+(i+1)));
+ if(item[2].includes('youtube.com/c/Affandiahnaf')){draft.youtubeSubscribers??='3,03 ribu';field(group,'Jumlah subscriber YouTube (contoh 3,03 ribu)',draft,'youtubeSubscribers')}
  if(isLinked(item[2])){
  draft.linkedinName??='Affandi Ahnaf Bahtiar';draft.linkedinHeadline??='Panitia sidang LPJ di Badan Perwakilan Mahasiswa Politeknik Negeri Cilacap';
  field(group,'Nama di banner LinkedIn',draft,'linkedinName');field(group,'Headline LinkedIn',draft,'linkedinHeadline');
