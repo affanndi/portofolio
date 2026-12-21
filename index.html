@@ -232,5 +232,17 @@ function show([name,desc,link,mode]){
 $('#viewer button').onclick=()=>view.close();view.onclose=()=>$('#detail').replaceChildren();
 render();
 
-fetch('./profile.json',{cache:'no-store'}).then(r=>r.json()).then(c=>{data=c;version=JSON.stringify(c);render()}).catch(()=>{version=null}).finally(()=>{ if(location.hash==='#podcast')$('#podcast')?.scrollIntoView({block:'center'});if(location.hash==='#getfish')$('#getfish')?.scrollIntoView({block:'start'});if(location.hash==='#sosial'){filter='Sosial';render()}if(location.hash==='#linkedin')$('#linkedin')?.scrollIntoView({block:'center'}) });
+let refreshID=0;
+async function refreshProfile(){
+ const id=++refreshID;
+ try{
+ const response=await fetch('./profile.json?rev=apps2&t='+Date.now(),{cache:'no-store'});
+ if(!response.ok)return;
+ const c=await response.json();
+ if(id!==refreshID||!Array.isArray(c.links)||c.links.some(l=>!Array.isArray(l)||/fx\s*tools/i.test(String(l[0])+String(l[2]))))return;
+ if(JSON.stringify(c)!==JSON.stringify(data)){data=c;render()}
+ }catch{}
+}
+window.addEventListener('pageshow',event=>{if(event.persisted)refreshProfile()});
+refreshProfile().finally(()=>{ if(location.hash==='#podcast')$('#podcast')?.scrollIntoView({block:'center'});if(location.hash==='#getfish')$('#getfish')?.scrollIntoView({block:'start'});if(location.hash==='#sosial'){filter='Sosial';render()}if(location.hash==='#linkedin')$('#linkedin')?.scrollIntoView({block:'center'}) });
 </script></html>
