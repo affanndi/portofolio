@@ -1,31 +1,182 @@
 {
-  "name": "Affan",
-  "role": "Developer & Designer",
-  "bio": "Aku membuat aplikasi musik, merancang antarmuka, dan membangun alat digital untuk kebutuhan sehari-hari.",
+  "name": "Affandi Ahnaf B",
+  "role": "Roblox Developer & 3D Artist",
+  "bio": "Aku membangun dunia di Roblox, dari Titik Nol Cilacap sampai Pantai Teluk Penyu. Di luar Roblox, aku membuat aplikasi, mendesain, dan mendokumentasikan acara lewat foto dan video.",
   "links": [
     [
-      "Fayles Music",
-      "Pemutar musik untuk Android dan Windows",
-      "https://affanndi.github.io/fayles/",
-      "web"
+      "3D, Roblox & Desain",
+      "Model Blender, peta Roblox, dan desain grafis",
+      "https://s.id/portofolioaffandi",
+      "card",
+      "Karya"
     ],
     [
-      "FXTools",
-      "Kumpulan alat digital dalam satu ruang",
-      "fxtools.html",
-      "web"
+      "Foto & Video",
+      "Fotografi, dokumentasi, dan penyuntingan",
+      "https://s.id/videofann",
+      "card",
+      "Karya"
+    ],
+    [
+      "Podcast Politeknik Negeri Cilacap",
+      "YouTube",
+      "https://youtu.be/K-fWDabK6Tw?si=kt7-dj5eb5crnlta",
+      "web",
+      "Video"
+    ],
+    [
+      "LinkedIn",
+      "Affandi Ahnaf B",
+      "https://www.linkedin.com/in/affandi-ahnaf-bahtiar-28b7b437a",
+      "card",
+      "Sosial"
+    ],
+    [
+      "Cilacap Roblox",
+      "TikTok · @affanstudio_",
+      "https://www.tiktok.com/@affanstudio_?is_from_webapp=1&sender_device=pc",
+      "card",
+      "Sosial"
+    ],
+    [
+      "YouTube",
+      "Affandiahnaf",
+      "https://youtube.com/c/Affandiahnaf",
+      "card",
+      "Sosial"
+    ],
+    [
+      "Instagram",
+      "Beranda Instagram",
+      "https://instagram.com/",
+      "card",
+      "Sosial"
     ],
     [
       "GitHub",
       "@affanndi · Kode dan proyek publik",
       "https://github.com/affanndi",
-      "card"
+      "card",
+      "Sosial"
     ],
     [
-      "LinkedIn",
-      "Profil profesional dan pengalaman kerja",
-      "",
-      "card"
+      "Fayles Music",
+      "Pemutar musik untuk Android dan Windows",
+      "https://affanndi.github.io/fayles/",
+      "web",
+      "Aplikasi"
+    ],
+    [
+      "FXTools",
+      "Kumpulan alat digital dalam satu ruang",
+      "fxtools.html",
+      "web",
+      "Aplikasi"
+    ],
+    [
+      "GetFish",
+      "Roblox · 3D modeling",
+      "https://www.roblox.com/share?code=bf0d4f95a1eb704c91a1af3e864faeeb&type=ExperienceDetails&stamp=1771178089380",
+      "card",
+      "Karya"
+    ],
+    [
+      "Titik Nol Cilacap",
+      "Pantai Kemiren & Teluk Penyu · Roblox",
+      "https://linktr.ee/cilacaproblox",
+      "web",
+      "Karya"
+    ],
+    [
+      "Video pilihan",
+      "YouTube",
+      "https://youtu.be/wpKFBWZ3Xrc",
+      "web",
+      "Video"
+    ],
+    [
+      "Portofolio Video Caffee",
+      "YouTube",
+      "https://youtu.be/pDiNqVtBpz0",
+      "web",
+      "Video"
+    ],
+    [
+      "Company Profile BPM PNC",
+      "YouTube",
+      "https://youtu.be/r2qa_A52bJ0",
+      "web",
+      "Video"
+    ],
+    [
+      "Feeds & Reels TRMC",
+      "Instagram · @trmcpnc",
+      "https://www.instagram.com/trmcpnc?igsh=MzZvd3kyNWxuMnp5",
+      "card",
+      "Video"
+    ],
+    [
+      "Editing konten multimedia",
+      "Google Drive",
+      "https://drive.google.com/drive/folders/1ac32VLcf0DViOAk0POJr8RmGUA1DGwhP",
+      "web",
+      "Dokumentasi"
+    ],
+    [
+      "Panitia Emicon",
+      "Google Drive",
+      "https://drive.google.com/drive/folders/1PdRBg99CLx_TeOAorlOGNIdXP86YRs5w",
+      "web",
+      "Dokumentasi"
+    ],
+    [
+      "Peserta Emicon",
+      "Google Drive",
+      "https://drive.google.com/drive/folders/1FRhk9wUjHnDATePMUBQgNSjyvLn6i5Qs",
+      "web",
+      "Dokumentasi"
+    ],
+    [
+      "Foto bersama final Emicon",
+      "Google Drive",
+      "https://drive.google.com/drive/folders/1upolpe-pkDk3Budn9THslrVHaRa2TlFD",
+      "web",
+      "Dokumentasi"
+    ],
+    [
+      "Video Jaksa",
+      "Google Drive",
+      "https://drive.google.com/drive/folders/1gHxf-DHLHTNNAtSLKaB110UmAquaLfc0",
+      "web",
+      "Dokumentasi"
+    ],
+    [
+      "Jaksa Masuk Kampus",
+      "Google Drive",
+      "https://drive.google.com/drive/folders/1DxAadtiiWpaTCjhUbq8NJZivNF8NV3El",
+      "web",
+      "Dokumentasi"
+    ],
+    [
+      "TOEFL PNC 2024",
+      "Google Drive",
+      "https://drive.google.com/drive/folders/1vsn79x_Us88eWPtsK2hAuYHnezH1eYFp",
+      "web",
+      "Dokumentasi"
+    ],
+    [
+      "Rapat Tahunan IOM 2024",
+      "Google Drive",
+      "https://drive.google.com/drive/folders/1DTWUYlI0-Nu4ZIY0GUOJPXfZaQIS6P4Y",
+      "web",
+      "Dokumentasi"
+    ],
+    [
+      "Kuliah Umum UQI Studio",
+      "Google Drive",
+      "https://drive.google.com/drive/folders/1yjNcyoBhbBdoPj_cL_ZvaSkQDP1PYFpo",
+      "web",
+      "Dokumentasi"
     ]
   ]
 }
