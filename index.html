@@ -22,7 +22,7 @@ body{background:#f3f6fb;color:#141b2d;--orange:#315aff;font-family:Inter,"Segoe 
 #viewer:has(.expanded){width:100%;max-width:none;max-height:100dvh;height:100dvh;border-radius:0;background:#0c1120;color:white;padding:10px}#viewer:has(.expanded) h2{font-size:18px}#viewer:has(.expanded) :is(#detail>p,#detail>.line,a){display:none}.expanded .zoom{cursor:zoom-out}#detail .expanded .stage img{height:calc(100dvh - 195px);aspect-ratio:auto}.expanded .rail button{flex-basis:100px}.expanded .rail{justify-content:safe center}
 @media(max-width:480px){.tiles{grid-template-columns:1fr}#detail .line button{padding:9px;font-size:12px}}
 .liCard{display:block;text-align:left;background:white;border:1px solid #dce4ed;border-radius:19px;overflow:hidden;grid-column:1/-1;color:#14263b;width:100%;overflow-wrap:anywhere}.liCover{height:110px;background:#0a5689 url('https://cdn.s.id/images/60229e40-c7fa-4fbc-91ad-1ae7bc3288f1_1000x384.png') center/cover;text-align:right;padding:12px}.liCover b{display:inline-block;background:#fff;color:#0a66c2;font:bold 17px Arial;letter-spacing:-.8px;padding:5px 9px;border-radius:6px}.liBody{padding:0 20px 20px}.liCard .liPhoto,#detail .liPhoto{width:88px;height:88px;margin:-46px 0 6px;border:4px solid white;border-radius:50%;display:block;object-fit:cover;background:white}.liBody strong{font-size:23px;letter-spacing:-.04em}.liBody p{font-size:15px;max-width:none;margin:4px 0}.liBody h3{font-size:17px;margin:16px 0 5px}.liBody span{display:inline-block;color:#085da9;font-size:14px;font-weight:600;margin-top:8px}.liTags span{padding:5px 10px;border-radius:16px;background:#edf5ff;margin-right:5px;font-size:13px}a.liCard:hover{border-color:#0a66c2}#viewer:has(.liCard) a{background:#0a66c2}
-#linkedin{scroll-margin:24px}.liCard:hover .liBody span{text-decoration:underline}#editor textarea{min-height:96px}</style>
+#linkedin{scroll-margin:24px}.liCard:hover .liBody span{text-decoration:underline}#editor textarea{min-height:96px}#getfish .tiles button:first-child{grid-column:1/-1}#getfish .tiles img{aspect-ratio:5/3}#getfish .tiles button:nth-child(n+4) img{aspect-ratio:2.16}#getfish .tiles button:not(:first-child) span{position:absolute;clip-path:inset(50%)}#getfish{scroll-margin:16px}</style>
 <header><b>affan<span>✳</span></b><nav><a href="#links">Karya & tautan</a><button class="pill" id="admin">⚙ Dashboard</button></nav></header>
 <main>
 <section class="hero"><div><img class="portrait" alt="" src="https://cdn.s.id/images/b3bdfedb-7286-4f46-8708-7b1a5e10772a_500x500.png"><small id="role"></small><h1></h1><p id="bio"></p></div>
@@ -54,14 +54,15 @@ function mapArt(g,n=0){
  img.onerror=()=>{img.onerror=null;img.style.objectFit='contain';img.src='https://tr.rbxcdn.com/180DAY-'+g[2]+'/512/512/Image/Png/noFilter'};
  img.src='https://tr.rbxcdn.com/180DAY-'+shots[games.indexOf(g)][n]+'/768/432/Image/Png/noFilter';return img
 }
-function gallery(i){
- const g=games[i],total=shots[i].length,wrap=make('div'),stage=make('div'),zoom=make('button'),rail=make('div'),counter=make('span');
+function gallery(i,pictures=null){
+ function picture(n){if(!pictures)return mapArt(g,n);const img=make('img');img.src=pictures[n];img.alt='';img.draggable=false;return img}
+ const g=games[i],total=pictures?pictures.length:shots[i].length,wrap=make('div'),stage=make('div'),zoom=make('button'),rail=make('div'),counter=make('span');
  wrap.className='preview';stage.className='stage';rail.className='rail';zoom.className='zoom';counter.setAttribute('aria-live','polite');
  stage.append(zoom,counter);wrap.append(stage);
  let current=0,start=null;
  function select(n){
  current=(n+total)%total;
- zoom.replaceChildren(mapArt(g,current));counter.textContent=(current+1)+' / '+total;
+ zoom.replaceChildren(picture(current));counter.textContent=(current+1)+' / '+total;
  [...rail.children].forEach((b,j)=>b.setAttribute('aria-pressed',String(j===current)));
  const active=rail.children[current];if(active)rail.scrollLeft=active.offsetLeft-(rail.clientWidth-active.clientWidth)/2
  }
@@ -69,7 +70,7 @@ function gallery(i){
  zoom.onclick=()=>expand(!wrap.classList.contains('expanded'));expand(false);
  if(total>1){
  wrap.append(rail);
- shots[i].forEach((_,j)=>{const b=make('button');b.setAttribute('aria-label','Gambar '+(j+1));b.append(mapArt(g,j));b.onclick=()=>select(j);rail.append(b)});
+ (pictures||shots[i]).forEach((_,j)=>{const b=make('button');b.setAttribute('aria-label','Gambar '+(j+1));b.append(picture(j));b.onclick=()=>select(j);rail.append(b)});
  for(const dir of [-1,1]){const b=make('button',dir===1?'›':'‹');b.className=dir===1?'forward':'back';b.setAttribute('aria-label',dir===1?'Gambar berikutnya':'Gambar sebelumnya');b.onclick=()=>select(current+dir);stage.append(b)}
  stage.ontouchstart=e=>start=e.touches.length===1?e.touches[0]:null;
  stage.ontouchend=e=>{if(!start)return;const t=e.changedTouches[0],dx=t.clientX-start.clientX; if(Math.abs(dx)>38&&Math.abs(dx)>Math.abs(t.clientY-start.clientY)){if(e.cancelable)e.preventDefault();select(current-Math.sign(dx))}start=null};
@@ -113,6 +114,25 @@ function render(){
  $('#count').textContent=String(list.length).padStart(2,'0')+' tautan';
  $('.grid').replaceChildren();
  for(const l of list){
+ if(l[2].includes('bf0d4f95a1eb704c91a1af3e864faeeb')){
+ const section=make('section'),tiles=make('div'),photos=images.slice(0,5);
+ section.id='getfish';section.className='maps';tiles.className='tiles';
+ const caption='Indo Strike · Majitos · Natuna Cavern · Skylar · Waktobi';
+ section.append(make('h3',l[0]),make('p',l[1]),make('p',caption));
+ photos.forEach((src,j)=>{
+ const tile=make('button'),img=make('img');img.src=src;img.alt='';
+ tile.append(img,make('span',j===0?'Lihat galeri · 5 gambar':'Foto '+(j+1)));
+ tile.onclick=()=>{
+ view.classList.remove('wide');$('#viewer h2').textContent=l[0];
+ const panel=gallery(null,photos);
+ $('#detail').replaceChildren(panel,make('p',caption));
+ $('#viewer a').href=url(l[2]);$('#viewer a').textContent='Main di Roblox ↗';
+ view.showModal();panel.querySelectorAll('.rail button')[j].click();view.scrollTop=0
+ };
+ tiles.append(tile)
+ });
+ section.append(tiles);$('.grid').append(section);continue
+ }
  if(isLinked(l[2])){const c=linkedCard(l[2]);if(!$('#linkedin'))c.id='linkedin';$('.grid').append(c);continue}
  if(l[2]==='https://www.roblox.com/share/g/439066923'){
  const group=make('section'),head=make('div'),title=make('div'),link=make('button','Lihat grup ↗'),tiles=make('div');
@@ -219,5 +239,5 @@ $('#publish').onclick=async()=>{
  }catch(e){statusEl.textContent=e.message}finally{button.disabled=false}
 };
 $('#admin').disabled=true;
-fetch('./profile.json',{cache:'no-store'}).then(r=>r.json()).then(c=>{data=c;version=JSON.stringify(c);render()}).catch(()=>{version=null}).finally(()=>{ $('#admin').disabled=false;if(location.hash==='#linkedin')$('#linkedin')?.scrollIntoView({block:'center'}) });
+fetch('./profile.json',{cache:'no-store'}).then(r=>r.json()).then(c=>{data=c;version=JSON.stringify(c);render()}).catch(()=>{version=null}).finally(()=>{ $('#admin').disabled=false;if(location.hash==='#getfish')$('#getfish')?.scrollIntoView({block:'start'});if(location.hash==='#linkedin')$('#linkedin')?.scrollIntoView({block:'center'}) });
 </script></html>
