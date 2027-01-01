@@ -1,7 +1,7 @@
 {
   "name": "Affandi Ahnaf Bahtiar",
   "role": "Kreator Multimedia & Pengembang Aplikasi",
-  "bio": "Saya mahasiswa Teknologi Rekayasa Multimedia di Politeknik Negeri Cilacap. Selama kuliah, saya banyak terlibat dalam produksi konten multimedia, mulai dari fotografi dan videografi hingga editing dan desain grafis. Beberapa di antaranya adalah konten TRMC dan video profil BPM PNC.\n\nDi luar kegiatan kampus, saya mengembangkan map Cilacap di Roblox, ikut mengerjakan model 3D untuk GetFish, serta membuat model dan animasi di Blender. Saya juga mengembangkan website dan aplikasi, salah satunya Fayles Music, dengan pendekatan vibe coding.",
+  "bio": "Saya mahasiswa Teknologi Rekayasa Multimedia di Politeknik Negeri Cilacap. Selain kuliah, saya aktif mengikuti berbagai kegiatan dan kepanitiaan kampus, terutama yang berkaitan dengan dokumentasi dan produksi konten. Saya terbiasa mengerjakan fotografi, videografi, editing, serta desain grafis. Beberapa karya saya antara lain konten TRMPNC dan video profil BPM PNC.\n\nDi luar kegiatan kampus, saya mengembangkan map Cilacap di Roblox, turut mengerjakan model 3D untuk GetFish, dan berkarya menggunakan Blender. Saya juga mengembangkan website dan aplikasi dengan pendekatan vibe coding, salah satunya Fayles Music.",
   "links": [
     [
       "3D Blender",
@@ -126,9 +126,9 @@
       "Video"
     ],
     [
-      "Feeds & Reels TRMC",
-      "Instagram · @trmcpnc",
-      "https://www.instagram.com/trmcpnc?igsh=MzZvd3kyNWxuMnp5",
+      "Feeds & Reels TRMPNC",
+      "Instagram · @trmpnc",
+      "https://www.instagram.com/trmpnc/",
       "card",
       "Video"
     ],
@@ -203,5 +203,9 @@
       "Desain",
       "design"
     ]
-  ]
+  ],
+  "archiveNotes": {
+    "3D Blender": "Galeri ini masih menampilkan model, render, dan karya 3D lama. Karya terbaru belum seluruhnya ditambahkan.",
+    "Desain": "Galeri ini masih menampilkan desain lama saya. Desain terbaru belum seluruhnya ditambahkan."
+  }
 }
