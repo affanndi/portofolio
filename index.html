@@ -482,6 +482,13 @@ function renderProfileActions(){
 $('.worksJump').onclick=$('.podcastJump').onclick=$('.navWorks').onclick;
 $('.eventJump').onclick=e=>{e?.preventDefault();filter='Dokumentasi';render();history.replaceState(null,'','#links');$('#links').scrollIntoView()};
 function initMotion(){
+ // Complete the layout shift before the browser measures the anchor target.
+ document.addEventListener('click',event=>{
+  if(!event.target.closest?.('header a[href^="#"], .hero a[href^="#"]'))return;
+  for(const transition of $('#bioMore').getAnimations?.()||[]){
+   if(transition.transitionProperty==='grid-template-rows'||transition.transitionProperty==='opacity')transition.finish();
+  }
+ },true);
  const bar=$('#tabs');
  if('ResizeObserver' in window)new ResizeObserver(positionTabIndicator).observe(bar);
  window.addEventListener('resize',positionTabIndicator);
