@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pratinjau ukuran layar · Portofolio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9edeb;color:#162421;font:14px system-ui,sans-serif}
+nav{padding:10px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+select,a{color:inherit;font:inherit}select{padding:7px;border-radius:6px;border:1px solid #b6c3bc;background:white}
+iframe{display:block;margin:0 auto;border:0;box-shadow:0 6px 32px #1a26221c;background:white;height:calc(100dvh - 62px)}
+@media(max-width:600px){nav{font-size:12px;gap:6px}}
+</style>
+<nav><label for="size">Lebar</label><select id="size" aria-label="Lebar layar"></select><a href="../">Buka portofolio</a></nav>
+<iframe title="Pratinjau portofolio"></iframe>
+<script>
+const sizes=[320,360,390,430,768,1024,1280,1440], menu=document.querySelector('select'), frame=document.querySelector('iframe');
+for(const width of sizes)menu.add(new Option(width+' px',width));
+const query=new URLSearchParams(location.search),current=Number(query.get('w'));
+menu.value=sizes.includes(current)?current:390;
+function resize(){
+ frame.width=menu.value;
+ query.set('w',menu.value);
+ history.replaceState(null,'','?'+query);
+}
+menu.onchange=resize;
+resize();
+frame.src='../?v='+encodeURIComponent(query.get('v')||'gallery');
+</script>
+</html>
